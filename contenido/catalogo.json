@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "minApp": 18,
   "lessons": [
     {
@@ -104,7 +104,8 @@
       "group": "Básicos",
       "requires": "b04_posicion_sol",
       "right": "{bpm=71} D5:1/4@5 C5:1/4 B4:1/4 A4:1/4 G4:1/2 A4:1/2 B4:1/4 A4:1/4 G4:1/4 A4:1/4 B4:1/2 B4:1/2 D5:1/4 D5:1/4 C5:1/4 C5:1/4 B4:1/4 B4:1/4 A4:1/2 G4:1/4 B4:1/4 D5:1/4 B4:1/4 G4:1/2 G4:1/2 C5:1/4 B4:1/4 A4:1/4 G4:1/4 A4:1/4 B4:1/4 A4:1/2 D5:1/4 C5:1/4 B4:1/4 A4:1/4 G4:1/2 _:1/2",
-      "left": null
+      "left": null,
+      "theory": "t45_cambiar_mano"
     },
     {
       "id": "l03_mano_izquierda",
@@ -11580,6 +11581,67 @@
               4,
               5
             ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t45_cambiar_mano",
+      "title": "Cambiar de mano",
+      "pages": [
+        {
+          "text": "Si la nota está lejos del pulgar, la mano se cambia de sitio entera, sin arrastrarla por las teclas.",
+          "visual": {
+            "type": "keys",
+            "from": 60,
+            "whites": 14,
+            "keys": [
+              69
+            ],
+            "names": true
+          }
+        },
+        {
+          "text": "Paso 1: mira la nota de destino antes de moverte. Paso 2: levanta la mano.",
+          "visual": {
+            "type": "keys",
+            "from": 60,
+            "whites": 14,
+            "keys": [
+              69
+            ],
+            "names": true
+          }
+        },
+        {
+          "text": "Paso 3: baja el pulgar sobre la nueva tecla. Paso 4: ahora sí, toca.",
+          "visual": {
+            "type": "keys",
+            "from": 60,
+            "whites": 14,
+            "keys": [
+              69,
+              71,
+              72,
+              74,
+              76
+            ],
+            "names": false,
+            "fingers": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "text": "Mira el vídeo: cómo se cambia la mano sin perder el sitio.",
+          "visual": {
+            "type": "video",
+            "url": "https://pianofacil-ayc.pages.dev/videos/cambiar-mano.mp4",
+            "label": "Cambiar de mano"
           }
         }
       ]
