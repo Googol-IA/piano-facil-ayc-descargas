@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "minApp": 18,
   "lessons": [
     {
@@ -2792,7 +2792,7 @@
       "section": "canciones",
       "group": "Populares",
       "requires": "s18_yankee_doodle",
-      "right": "{bpm=96} {ts=2/4} C4:1/8 C4:1/8 E4:1/8 E4:1/8 G4:1/8 G4:1/8 E4:1/4 F4:1/8 F4:1/8 D4:1/8 D4:1/8 B3:1/8 B3:1/8 G3:1/4 C4:1/8 C4:1/8 E4:1/8 E4:1/8 G4:1/8 G4:1/8 E4:1/4 F4:1/8 F4:1/8 D4:1/8 D4:1/8 B3:1/8 B3:1/8 G3:1/4 C4:1/2",
+      "right": "{bpm=96} {ts=2/4} {p} C4:1/8 C4:1/8 E4:1/8 E4:1/8 G4:1/8 G4:1/8 E4:1/4 F4:1/8 F4:1/8 D4:1/8 D4:1/8 {<} B3:1/8 B3:1/8 G3:1/4 C4:1/8 C4:1/8 E4:1/8 E4:1/8 G4:1/8 G4:1/8 E4:1/4 F4:1/8 F4:1/8 D4:1/8 D4:1/8 B3:1/8 B3:1/8 G3:1/4 {!} {ff} C4:1/2",
       "left": null,
       "exam": true,
       "theory": "t35_matices",
