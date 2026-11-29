@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "minApp": 18,
   "lessons": [
     {
@@ -1161,18 +1161,6 @@
       "theory": "t36_ligado_picado"
     },
     {
-      "id": "lp_nana_brahms",
-      "title": "Nana de Brahms",
-      "subtitle": "Johannes Brahms · Wiegenlied · versión sencilla",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Intermedios",
-      "requires": "i22_nana",
-      "right": "{bpm=84} {ts=3/4} {up=1/4} A4:1/8@1 A4:1/8 C5:1/2 A4:1/8 A4:1/8 C5:1/2 A4:1/8 C5:1/8 F5:1/4 E5:3/8 D5:1/8 D5:1/4 C5:1/4 G4:1/8@4 A4:1/8 Bb4:1/4 G4:1/4 G4:1/8 A4:1/8 Bb4:1/2 G4:1/8 Bb4:1/8 E5:1/8@4 D5:1/8 C5:1/4 E5:1/4 F5:1/2 F4:1/8@1 F4:1/8 F5:1/2 D5:1/8 Bb4:1/8 C5:1/2 A4:1/8 F4:1/8 Bb4:1/4@3 C5:1/4 D5:1/4 C5:1/2 F4:1/8 F4:1/8 F5:1/2 D5:1/8 Bb4:1/8 C5:1/2 A4:1/8 F4:1/8 Bb4:1/4@4 A4:1/4 G4:1/4 F4:1/2",
-      "left": null,
-      "chords": "F F F C7 C7 C7 C7 F Bb F C7 F Bb F C7 F"
-    },
-    {
       "id": "i23_polca",
       "title": "Polca",
       "subtitle": "Corcheas saltarinas en 2 por 4",
@@ -1691,17 +1679,6 @@
       "theory": "t42_tarantela"
     },
     {
-      "id": "lp_johnny_marching",
-      "title": "When Johnny Comes Marching Home",
-      "subtitle": "Canción tradicional (Guerra Civil, EE. UU.) · versión sencilla",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Avanzados",
-      "requires": "a17_tarantela",
-      "right": "{bpm=108} {ts=6/8} {up=1/8} E3:1/8@5 E3:1/8 A3:1/8 A3:1/8 A3:1/4 B3:1/8 C4:1/4 B3:1/8 C4:1/4 A3:1/8 G3:3/8 G3:1/4 E3:1/8 G3:3/8 G3:1/4 E3:1/8 E3:1/8 A3:1/8 A3:1/8 A3:1/4 B3:1/8 C4:1/4 B3:1/8 C4:1/4 D4:1/8 E4:3/8 E4:1/4 C4:1/8 E4:3/8 E4:1/8 C4:1/8 D4:1/8 E4:1/4 E4:1/8 E4:1/8 D4:1/8 C4:1/8 D4:1/4 D4:1/8 D4:1/4 B3:1/8 C4:1/4 C4:1/8 C4:1/8 B3:1/8 A3:1/8 B3:1/4 B3:1/8 B3:1/8 C4:1/8 D4:1/8 E4:3/8 D4:3/8 C4:3/8 B3:3/8 E3:1/8 A3:1/8 A3:1/8 A3:1/4 G#3:1/8 A3:3/4",
-      "left": null
-    },
-    {
       "id": "a18_terceras_dos_manos",
       "title": "Terceras que suben y bajan",
       "subtitle": "Dos notas a la vez con la derecha y bajos con la izquierda",
@@ -1894,17 +1871,6 @@
       "left": "C3:1/8 G3:1/8 E3:1/8 G3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 F3:1/8 C4:1/8 A3:1/8 C4:1/8 F3:1/8 C4:1/8 A3:1/8 C4:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 E3:1/8 B3:1/8 G#3:1/8 B3:1/8 E3:1/8 B3:1/8 G#3:1/8 B3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 D3:1/8 A3:1/8 F3:1/8 A3:1/8 D3:1/8 A3:1/8 F3:1/8 A3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 C3:1 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1 C3:1/8 G3:1/8 E3:1/8 G3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 F3:1/8 C4:1/8 A3:1/8 C4:1/8 F3:1/8 C4:1/8 A3:1/8 C4:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 E3:1/8 B3:1/8 G#3:1/8 B3:1/8 E3:1/8 B3:1/8 G#3:1/8 B3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 D3:1/8 A3:1/8 F3:1/8 A3:1/8 D3:1/8 A3:1/8 F3:1/8 A3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 C3:1/8 G3:1/8 E3:1/8 G3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 C3:1 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 A2:1/8 E3:1/8 C3:1/8 E3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 G2:1/8 D3:1/8 B2:1/8 D3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 D3:1/8 A3:1/8 F#3:1/8 A3:1/8 G2:1"
     },
     {
-      "id": "lp_trumpet_voluntary",
-      "title": "Trumpet Voluntary",
-      "subtitle": "Jeremiah Clarke · versión sencilla",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Avanzados",
-      "requires": "a32_gran_sonatina",
-      "right": "{bpm=100} C5:1/2@1 D5:3/8 C5:1/16 D5:1/16 E5:3/8 F5:1/8 E5:1/4 D5:1/4 C5:1/4 D5:1/4 E5:1/4 D5:1/8@2 C5:1/8@1 D5:1/4@3 G4:1/4@1 G4:1/4 G4:1/4 C5:1/2@1 D5:3/8 C5:1/16 D5:1/16 E5:3/8 F5:1/8 E5:1/4 D5:1/4 C5:1/8 D5:1/8 C5:1/8 D5:1/8 D5:3/8 C5:1/8 C5:3/4 _:1/4",
-      "left": null
-    },
-    {
       "id": "a33_vals_largo",
       "title": "Vals largo",
       "subtitle": "El vals de las flores tres veces seguidas, para bailarlo con calma",
@@ -1948,17 +1914,6 @@
       "requires": "l05_cinco_notas",
       "right": "{bpm=96} E4:1/4@3 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2 E4:1/4@3 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2",
       "left": "C3+G3:3/4 _:1/4 G3:1/4 G3:1/4 C3:1/2 G3:1/4 F3:1/4 G3:1/4 _:1/4 G3:1/4 F3:1/4 E3:1/2 C3+G3:3/4 _:1/4 G3:1/4 G3:1/4 C3:1/2 G3:1/4 F3:1/4 G3:1/4 _:1/4 G3:1/4 F3:1/4 E3:1/2"
-    },
-    {
-      "id": "pa_auld_lang_syne",
-      "title": "Auld Lang Syne",
-      "subtitle": "Canción tradicional escocesa · solo melodía",
-      "language": "inst",
-      "section": "canciones",
-      "group": "Para aprender",
-      "requires": "l05_cinco_notas",
-      "right": "{bpm=88} {up=1/4} C4:1/4 F4:3/8 E4:1/8 F4:1/4 A4:1/4 G4:3/8 F#4:1/8 G4:1/4 A4:1/4 F4:3/8 F4:1/8 A4:1/4 C5:1/4 D5:3/4 D5:1/4 C5:3/8 A4:1/8 A4:1/4 F4:1/4 G4:3/8 F#4:1/8 G4:1/4 A4:1/4 F4:3/8 D4:1/8 D4:1/4 C4:1/4 F4:3/4 D5:1/4 C5:3/8 A4:1/8 A4:1/4 F4:1/4 G4:3/8 F#4:1/8 G4:1/4 D5:1/4 C5:3/8 A4:1/8 A4:1/4 C5:1/4 D5:3/4 D5:1/4 C5:3/8 A4:1/8 A4:1/4 F4:1/4 G4:3/8 F#4:1/8 G4:1/4 A4:1/8 G4:1/8 F4:3/8 D4:1/8 D4:1/4 C4:1/4 F4:3/4",
-      "left": null
     },
     {
       "id": "pa_aura_lee",
@@ -2116,17 +2071,6 @@
       "left": null
     },
     {
-      "id": "pa_johnny_marching",
-      "title": "When Johnny Comes Marching Home",
-      "subtitle": "Canción tradicional (Guerra Civil, EE. UU.) · versión sencilla",
-      "language": "inst",
-      "section": "canciones",
-      "group": "Para aprender",
-      "requires": "l05_cinco_notas",
-      "right": "{bpm=108} {ts=6/8} {up=1/8} E3:1/8@5 E3:1/8 A3:1/8 A3:1/8 A3:1/4 B3:1/8 C4:1/4 B3:1/8 C4:1/4 A3:1/8 G3:3/8 G3:1/4 E3:1/8 G3:3/8 G3:1/4 E3:1/8 E3:1/8 A3:1/8 A3:1/8 A3:1/4 B3:1/8 C4:1/4 B3:1/8 C4:1/4 D4:1/8 E4:3/8 E4:1/4 C4:1/8 E4:3/8 E4:1/8 C4:1/8 D4:1/8 E4:1/4 E4:1/8 E4:1/8 D4:1/8 C4:1/8 D4:1/4 D4:1/8 D4:1/4 B3:1/8 C4:1/4 C4:1/8 C4:1/8 B3:1/8 A3:1/8 B3:1/4 B3:1/8 B3:1/8 C4:1/8 D4:1/8 E4:3/8 D4:3/8 C4:3/8 B3:3/8 E3:1/8 A3:1/8 A3:1/8 A3:1/4 G#3:1/8 A3:3/4",
-      "left": null
-    },
-    {
       "id": "pa_jolly_st_nicholas",
       "title": "Jolly Old St. Nicholas (Alegre San Nicolás)",
       "subtitle": "Villancico tradicional · versión sencilla",
@@ -2238,18 +2182,6 @@
       "requires": "l05_cinco_notas",
       "right": "{bpm=100} {ts=3/4} F4:1/4 F4:1/4 F4:1/4 F4:1/2 A4:1/4 C5:1/4 C5:1/4 A4:1/4 F4:1/4 _:1/4 _:1/4",
       "left": null
-    },
-    {
-      "id": "pa_nana_brahms",
-      "title": "Nana de Brahms",
-      "subtitle": "Johannes Brahms · Wiegenlied · versión sencilla",
-      "language": "inst",
-      "section": "canciones",
-      "group": "Para aprender",
-      "requires": "l05_cinco_notas",
-      "right": "{bpm=84} {ts=3/4} {up=1/4} A4:1/8@1 A4:1/8 C5:1/2 A4:1/8 A4:1/8 C5:1/2 A4:1/8 C5:1/8 F5:1/4 E5:3/8 D5:1/8 D5:1/4 C5:1/4 G4:1/8@4 A4:1/8 Bb4:1/4 G4:1/4 G4:1/8 A4:1/8 Bb4:1/2 G4:1/8 Bb4:1/8 E5:1/8@4 D5:1/8 C5:1/4 E5:1/4 F5:1/2 F4:1/8@1 F4:1/8 F5:1/2 D5:1/8 Bb4:1/8 C5:1/2 A4:1/8 F4:1/8 Bb4:1/4@3 C5:1/4 D5:1/4 C5:1/2 F4:1/8 F4:1/8 F5:1/2 D5:1/8 Bb4:1/8 C5:1/2 A4:1/8 F4:1/8 Bb4:1/4@4 A4:1/4 G4:1/4 F4:1/2",
-      "left": null,
-      "chords": "F F F C7 C7 C7 C7 F Bb F C7 F Bb F C7 F"
     },
     {
       "id": "pa_old_smoky",
@@ -2416,17 +2348,6 @@
       "requires": "l05_cinco_notas",
       "right": "{bpm=120} C4:1/4@1 C4:1/4@1 _:1/2 E4:1/4@3 E4:1/4@3 C4:1/4@1 C4:1/4@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1 C4:1/4@1 C4:1/4@1 _:1/2 E4:1/4@3 E4:1/4@3 C4:1/4@1 C4:1/4@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1 C4:1/4@1 C4:1/4@1 _:1/2 E4:1/4@3 E4:1/4@3 C4:1/4@1 C4:1/4@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1 E4:1/2@3 C4:1/2@1 E4:1/2@3 C4:1/2@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1",
       "left": "_:1/2 G3:1/4@3 G3:1/4@3 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1 _:1/2 G3:1/2@3 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1 _:1/2 G3:1/4@3 G3:1/4@3 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1 _:1 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1"
-    },
-    {
-      "id": "pa_trumpet_voluntary",
-      "title": "Trumpet Voluntary",
-      "subtitle": "Jeremiah Clarke · versión sencilla",
-      "language": "inst",
-      "section": "canciones",
-      "group": "Para aprender",
-      "requires": "l05_cinco_notas",
-      "right": "{bpm=100} C5:1/2@1 D5:3/8 C5:1/16 D5:1/16 E5:3/8 F5:1/8 E5:1/4 D5:1/4 C5:1/4 D5:1/4 E5:1/4 D5:1/8@2 C5:1/8@1 D5:1/4@3 G4:1/4@1 G4:1/4 G4:1/4 C5:1/2@1 D5:3/8 C5:1/16 D5:1/16 E5:3/8 F5:1/8 E5:1/4 D5:1/4 C5:1/8 D5:1/8 C5:1/8 D5:1/8 D5:3/8 C5:1/8 C5:3/4 _:1/4",
-      "left": null
     },
     {
       "id": "s06_hot_cross_buns",
