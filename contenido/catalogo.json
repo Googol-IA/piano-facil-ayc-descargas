@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "minApp": 18,
   "lessons": [
     {
@@ -13,17 +13,6 @@
       "right": "{bpm=64} C4:1/4@1 D4:1/4@2 E4:1/4@3 E4:1/4 D4:1/4 C4:1/4 C4:1/2 C4:1/4 D4:1/4 E4:1/4 C4:1/4 E4:1/4 D4:1/4 C4:1/2 E4:1/4 D4:1/4 C4:1/4 D4:1/4 E4:1/2 E4:1/2 D4:1/4 D4:1/4 E4:1/4 D4:1/4 C4:1 C4:1/4 C4:1/4 D4:1/4 D4:1/4 E4:1/4 E4:1/4 D4:1/2 E4:1/4 E4:1/4 D4:1/4 D4:1/4 C4:1/2 C4:1/2 C4:1/4 E4:1/4 D4:1/4 E4:1/4 C4:1",
       "left": null,
       "theory": "t01_teclado"
-    },
-    {
-      "id": "lp_little_bo_peep",
-      "title": "Little Bo-Peep",
-      "subtitle": "Canción infantil tradicional · fácil",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "l01_do_re_mi",
-      "right": "{bpm=100} {ts=3/4} G4:1/4@1 G4:1/4 G4:1/4 G4:1/2 G4:1/4 A4:1/2@2 A4:1/4 A4:1/2 A4:1/4 B4:1/4@3 C5:1/4@4 D5:1/4@5 D5:1/4 C5:1/4 B4:1/4 B4:3/4 A4:3/4@2 D5:1/4@5 B4:1/4@3 B4:1/4 D5:1/2 B4:1/4 C5:1/4@4 A4:1/4@2 A4:1/4 A4:1/2 A4:1/4 B4:1/4@3 C5:1/4 B4:1/4 A4:1/4 G4:1/4 A4:1/4 G4:3/4 G4:3/4",
-      "left": null
     },
     {
       "id": "l02_mi_fa_sol",
@@ -50,17 +39,6 @@
       "theory": "t03_duraciones"
     },
     {
-      "id": "lp_coming_round_mountain",
-      "title": "She'll Be Coming Round the Mountain",
-      "subtitle": "Canción tradicional estadounidense · primera frase · versión corta",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "l06_largas_y_cortas",
-      "right": "{bpm=100} {up=1/2} G4:1/4 A4:1/4 C5:1/4 C5:1/4 C5:1/4 C5:1/4 A4:1/4 G4:1/4 E4:1/4 G4:1/4 C5:1",
-      "left": null
-    },
-    {
       "id": "l05_cinco_notas",
       "title": "Cinco notas",
       "subtitle": "Los cinco dedos en su sitio",
@@ -74,12 +52,12 @@
     {
       "id": "lp_skip_to_my_lou",
       "title": "Skip to My Lou",
-      "subtitle": "Canción popular tradicional (EE. UU.) · fácil",
+      "subtitle": "Canción popular tradicional (EE. UU.) · posición de Do; el pulgar se estira hasta el Si",
       "language": "inst",
       "section": "lecciones",
       "group": "Básicos",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=110} E4:1/4@3 _:1/4 C4:1/4@1 _:1/4 E4:1/4@3 E4:1/8 E4:1/8 G4:1/4@5 _:1/4 D4:1/4@2 _:1/4 B3:1/4@1 _:1/4 D4:1/4@2 D4:1/8 D4:1/8 F4:1/4@4 _:1/4 E4:1/4@3 _:1/4 C4:1/4@1 _:1/4 E4:1/4@3 E4:1/8 E4:1/8 G4:1/4@5 _:1/4 D4:1/4@2 E4:1/8@3 F4:1/8@4 E4:1/4@3 D4:1/4@2 C4:1/2@1 C4:1/2",
+      "right": "{bpm=110} E4:1/4@3 _:1/4 C4:1/4@1 _:1/4 E4:1/4@3 E4:1/8@3 E4:1/8@3 G4:1/4@5 _:1/4 D4:1/4@2 _:1/4 B3:1/4@1 _:1/4 D4:1/4@2 D4:1/8@2 D4:1/8@2 F4:1/4@4 _:1/4 E4:1/4@3 _:1/4 C4:1/4@1 _:1/4 E4:1/4@3 E4:1/8@3 E4:1/8@3 G4:1/4@5 _:1/4 D4:1/4@2 E4:1/8@3 F4:1/8@4 E4:1/4@3 D4:1/4@2 C4:1/2@1 C4:1/2@1",
       "left": null
     },
     {
@@ -92,17 +70,6 @@
       "requires": "l05_cinco_notas",
       "right": "{bpm=72} C4:1/4 E4:1/4 C4:1/4 E4:1/4 D4:1/4 F4:1/4 D4:1/2 E4:1/4 G4:1/4 E4:1/4 G4:1/4 F4:1/4 D4:1/4 C4:1/2 C4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/2 C4:1/2 D4:1/4 F4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/4 D4:1/2 G4:1/4 E4:1/4 F4:1/4 D4:1/4 E4:1/4 C4:1/4 D4:1/2 C4:1/4 E4:1/4 D4:1/4 F4:1/4 E4:1/4 G4:1/4 C4:1/4 _:1/4",
       "left": null
-    },
-    {
-      "id": "lp_down_by_station",
-      "title": "Down by the Station",
-      "subtitle": "Canción infantil tradicional · fácil",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "b01_saltitos",
-      "right": "{bpm=100} F4:1/4@3 F4:1/8 G4:1/8 A4:1/4 A4:1/4 G4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/4 C4:1/4 A4:1/8@3 A4:1/8 A4:1/8 Bb4:1/8 C5:1/8 C5:1/8 C5:1/8 C5:1/8 Bb4:1/4 Bb4:1/8 C5:1/8 A4:1/2 F4:1/8@3 F4:1/8 F4:1/8 G4:1/8 A4:1/4 A4:1/4 G4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/4 C4:1/4 F4:1/4@2 F4:1/4 C5:1/4@5 C5:1/4 G4:1/4@2 A4:1/4 F4:1/2",
-      "left": "F3+A3+C4:1 C3+E3+G3:1/2 F3+A3:1/2 F3+A3+C4:1 C3+E3+G3:1/2 F3+A3+C4:1/2 F3+A3+C4:1 C3+E3+G3:1/2 F3+A3:1/2 F3+A3+C4:1 C3+E3+G3:1/2 F3+A3+C4:1/2"
     },
     {
       "id": "b02_notas_repetidas",
@@ -128,17 +95,6 @@
       "theory": "t04_silencios"
     },
     {
-      "id": "lp_hickory_dickory",
-      "title": "Hickory Dickory Dock",
-      "subtitle": "Canción infantil tradicional · fragmento · versión corta",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "b03_silencios",
-      "right": "{bpm=100} {ts=6/8} {up=1/8} G4:1/8@2 C5:1/4@5 C5:1/8 B4:1/4 B4:1/8 A4:1/4 A4:1/8 G4:3/8 G4:1/8@2 A4:1/8 G4:1/8@2 F4:1/8@1 E4:1/8 D4:1/8@3 C4:1/8 _:1/8 _:1/8 _:1/4",
-      "left": null
-    },
-    {
       "id": "b04_posicion_sol",
       "title": "Posición de Sol",
       "subtitle": "El pulgar en Sol: Sol, La, Si, Do, Re",
@@ -149,6 +105,17 @@
       "right": "{bpm=61} G4:1/4@1 A4:1/4@2 B4:1/4@3 C5:1/4@4 D5:1/2@5 D5:1/4 C5:1/4 B4:1/4 A4:1/4 G4:1/2 G4:1/4 A4:1/4 B4:1/4 G4:1/4 B4:1/4 A4:1/4 G4:1/2 B4:1/4 C5:1/4 D5:1/4 B4:1/4 C5:1/4 A4:1/4 B4:1/2 G4:1/4 B4:1/4 A4:1/4 C5:1/4 B4:1/4 D5:1/4 C5:1/2 D5:1/4 B4:1/4 C5:1/4 A4:1/4 B4:1/4 A4:1/4 G4:1/4 _:1/4",
       "left": null,
       "theory": "t14_posicion_sol"
+    },
+    {
+      "id": "lp_little_bo_peep",
+      "title": "Little Bo-Peep",
+      "subtitle": "Canción infantil tradicional · fácil",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Básicos",
+      "requires": "b04_posicion_sol",
+      "right": "{bpm=100} {ts=3/4} G4:1/4 G4:1/4 G4:1/4 G4:1/2 G4:1/4 A4:1/2 A4:1/4 A4:1/2 A4:1/4 B4:1/4 C5:1/4 D5:1/4 D5:1/4 C5:1/4 B4:1/4 B4:3/4 A4:3/4 D5:1/4 B4:1/4 B4:1/4 D5:1/2 B4:1/4 C5:1/4 A4:1/4 A4:1/4 A4:1/2 A4:1/4 B4:1/4 C5:1/4 B4:1/4 A4:1/4 G4:1/4 A4:1/4 G4:3/4 G4:3/4",
+      "left": null
     },
     {
       "id": "b05_sol_abajo",
@@ -163,15 +130,15 @@
       "theory": "t45_cambiar_mano"
     },
     {
-      "id": "lp_old_smoky",
-      "title": "On Top of Old Smoky",
-      "subtitle": "Canción tradicional de los Apalaches · fácil",
+      "id": "lp_hickory_dickory",
+      "title": "Hickory Dickory Dock",
+      "subtitle": "Canción infantil tradicional · fragmento · versión corta",
       "language": "inst",
       "section": "lecciones",
       "group": "Básicos",
       "requires": "b05_sol_abajo",
-      "right": "{bpm=96} {ts=3/4} {up=1/4} C4:1/4@1 C4:1/4@1 E4:1/4@2 G4:1/4@3 C5:3/4@5 A4:3/4@3 _:1/4 _:1/4 A4:1/4@3 F4:1/4@1 G4:1/4 A4:1/4 G4:3/4 G4:3/4 _:1/4 _:1/4 C4:1/4@1 C4:1/4 E4:1/4@3 G4:1/4@5 G4:3/4 D4:3/4@2 _:1/4 _:1/4 E4:1/4@3 F4:1/4@4 E4:1/4@3 D4:1/4@2 C4:1/4@1 E4:1/4@3 G4:1/4@5 F4:1/4@1 A4:1/4@3 C5:1/4@5 C5:1/2",
-      "left": "{ts=3/4} {up=1/4} _:1/4 _:3/4 F2:1/4@5 C3:1/4@2 F3:1/4@1 F2:1/4@5 C3:1/4@2 F3:1/4@1 F2:3/4 _:3/4 C3:1/4@5 G3:1/4@2 C4:1/4@1 C3:1/4@5 G3:1/4@2 C4:1/4@1 C3:3/4 _:3/4 G2:1/4@5 D3:1/4@2 G3:1/4@1 G2:1/4@5 D3:1/4@2 G3:1/4@1 G2:3/4 _:3/4 C3:1/4@5 G3:1/4@2 C4:1/4@1 F2:1/4@5 C3:1/4@2 F3:1/4@1 C3:1/2"
+      "right": "{bpm=100} {ts=6/8} {up=1/8} G4:1/8 C5:1/4 C5:1/8 B4:1/4 B4:1/8 A4:1/4 A4:1/8 G4:3/8 G4:1/8 A4:1/8 G4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/8 _:1/8 _:1/8 _:1/4",
+      "left": null
     },
     {
       "id": "l03_mano_izquierda",
@@ -184,17 +151,6 @@
       "right": null,
       "left": "{bpm=66} C3:1/4@5 D3:1/4@4 E3:1/4@3 E3:1/4 D3:1/4 C3:1/4 C3:1/2 C3:1/4 D3:1/4 E3:1/4 C3:1/4 E3:1/4 D3:1/4 C3:1/2 E3:1/4 D3:1/4 C3:1/4 D3:1/4 E3:1/2 E3:1/2 D3:1/4 D3:1/4 E3:1/4 D3:1/4 C3:1 C3:1/4 C3:1/4 D3:1/4 D3:1/4 E3:1/4 E3:1/4 D3:1/2 E3:1/4 E3:1/4 D3:1/4 D3:1/4 C3:1/2 C3:1/2 C3:1/4 E3:1/4 D3:1/4 E3:1/4 C3:1",
       "theory": "t05_izquierda"
-    },
-    {
-      "id": "lp_tres_gatitos",
-      "title": "Tres gatitos",
-      "subtitle": "Tradicional española · fácil",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "l03_mano_izquierda",
-      "right": "{bpm=120} C4:1/4@1 C4:1/4@1 _:1/2 E4:1/4@3 E4:1/4@3 C4:1/4@1 C4:1/4@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1 C4:1/4@1 C4:1/4@1 _:1/2 E4:1/4@3 E4:1/4@3 C4:1/4@1 C4:1/4@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1 C4:1/4@1 C4:1/4@1 _:1/2 E4:1/4@3 E4:1/4@3 C4:1/4@1 C4:1/4@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1 E4:1/2@3 C4:1/2@1 E4:1/2@3 C4:1/2@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1",
-      "left": "_:1/2 G3:1/4@3 G3:1/4@3 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1 _:1/2 G3:1/2@3 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1 _:1/2 G3:1/4@3 G3:1/4@3 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1 _:1 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1"
     },
     {
       "id": "b09_izq_saltos",
@@ -217,18 +173,6 @@
       "requires": "b09_izq_saltos",
       "right": null,
       "left": "{bpm=64} C3:1/4@5 D3:1/4@4 E3:1/4@3 F3:1/4@2 G3:1/2@1 G3:1/4@1 F3:1/4@2 E3:1/4@3 D3:1/4@4 C3:1/2@5 C3:1/4 E3:1/4 D3:1/4 F3:1/4 E3:1/4 G3:1/4 F3:1/2 G3:1/4 E3:1/4 F3:1/4 D3:1/4 E3:1/4 C3:1/4 D3:1/2 C3:1/4 D3:1/4 E3:1/4 F3:1/4 G3:1/4 G3:1/4 G3:1/2 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3:1/4 C3:1/4 C3:1/2"
-    },
-    {
-      "id": "lp_kumbaya",
-      "title": "Kumbayá",
-      "subtitle": "Espiritual tradicional · fácil",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "l08_izquierda_cinco",
-      "right": "{bpm=108} {up=1/2} F4:1/4@1 A4:1/4@2 C5:3/8@4 C5:1/8 C5:1/2 _:1/2 D5:1/4@5 D5:1/4 C5:1@4 _:1/2 F4:1/4@1 A4:1/4@2 C5:3/8 C5:1/8 C5:1/2 _:1/2 Bb4:1/4@4 A4:1/4 G4:1 _:1/2 F4:1/4 A4:1/4 C5:3/8 C5:1/8 C5:1/2 _:1/2 D5:1/4 D5:1/4 C5:1 _:1/2 Bb4:1/2@3 A4:1/2@2 F4:1/2@1 _:1/2 G4:1/4@2 G4:1/4 F4:1@1 F4:1/2",
-      "left": "{up=1/2} _:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/4 Bb3:1/4@2 D4:1/2@1 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/2 _:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 E3:1/4 Bb3:1/4 C4:1/4 Bb3:1/4 E3:1/2 _:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/2 _:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 E3:1/4 Bb3:1/4 C4:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/2",
-      "chords": "F Bb/F F F F Bb/F C7/E C7/E F Bb/F F F F C7/E F F"
     },
     {
       "id": "l07_escala_de_do",
@@ -262,7 +206,7 @@
       "section": "lecciones",
       "group": "Básicos",
       "requires": "b06_corcheas",
-      "right": "{bpm=100} {up=1/2} C4:1/4@1 E4:1/4@2 G4:3/8@4 E4:1/8@2 G4:1/4@4 A4:1/4 G4:1/2@4 E4:1/4@2 G4:1/4@4 A4:1@5 G4:1/2 E4:1/4 G4:1/4 G4:3/8@5 E4:1/8@3 F4:1/4 E4:1/4 D4:1/2@2 C4:1/4@1 D4:1/4 E4:1/2@3 D4:1/2 C4:1/2@1",
+      "right": "{bpm=100} {up=1/2} C4:1/4 E4:1/4 G4:3/8 E4:1/8 G4:1/4 A4:1/4 G4:1/2 E4:1/4 G4:1/4 A4:1 G4:1/2 E4:1/4 G4:1/4 G4:3/8 E4:1/8 F4:1/4 E4:1/4 D4:1/2 C4:1/4 D4:1/4 E4:1/2 D4:1/2 C4:1/2",
       "left": null
     },
     {
@@ -285,7 +229,7 @@
       "section": "lecciones",
       "group": "Básicos",
       "requires": "b07_puntillo",
-      "right": "{bpm=120} E4:1/4@3 E4:1/4 E4:1/4 E4:1/4 D4:1/4 D4:1/4 D4:1/2 C4:1/4 C4:1/4 C4:1/4 C4:1/4 E4:1 _:1 _:1 D4:1/4 C4:1/4 D4:1/4 E4:1/4 D4:1",
+      "right": "{bpm=120} E4:1/4 E4:1/4 E4:1/4 E4:1/4 D4:1/4 D4:1/4 D4:1/2 C4:1/4 C4:1/4 C4:1/4 C4:1/4 E4:1 _:1 _:1 D4:1/4 C4:1/4 D4:1/4 E4:1/4 D4:1",
       "left": null
     },
     {
@@ -333,17 +277,6 @@
       "left": "_:1 _:1 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3:1/2 _:1/2 _:1 _:1 C3:1/4 D3:1/4 E3:1/4 D3:1/4 C3:1/2 _:1/2 _:1 _:1"
     },
     {
-      "id": "lp_aura_lee",
-      "title": "Aura Lee",
-      "subtitle": "Canción tradicional norteamericana (G. R. Poulton)",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "b12_turnos",
-      "right": "{bpm=80} E4+G4:1/4 E4+C5:1/4 E4+B4:1/4 E4+C5:1/4 F#4+D5:1/4 F#4+A4:1/4 F#4+D5:1/2 F4+C5:1/4 F4+B4:1/4 F4+A4:1/4 F4+B4:1/4 E4+C5:1 E4+G4:1/4 E4+C5:1/4 E4+B4:1/4 E4+C5:1/4 F#4+D5:1/4 F#4+A4:1/4 F#4+D5:1/2 F4+C5:1/4 F4+B4:1/4 F4+A4:1/4 F4+B4:1/4 E4+C5:1 G4+E5:1/4 G4+E5:1/4 G4+E5:1/2 G#4+E5:1/4 G#4+E5:1/4 G#4+E5:1/2 A4+E5:1/4 A4+D5:1/4 Ab4+C5:1/4 Ab4+D5:1/4 E4+C5:1 G4+E5:1/4 G4+E5:1/4 A4+F5:1/4 G4+E5:1/4 F#4+D5:1/4 F#4+A4:1/4 F#4+D5:1/2 F4+C5:1/4 F4+B4:1/4 G4+E5:1/4 F4+D5:1/4 E4+C5:1",
-      "left": "C3:1 D3:1 G2:1 C3:1 C3:1 D3:1 G2:1 C3:1 C3:1 E3:1 F3:1/2 F3:1/2 C3:1 C3:1 D3:1 G2:1 C3:1"
-    },
-    {
       "id": "b13_pregunta_respuesta",
       "title": "Pregunta y respuesta",
       "subtitle": "La derecha pregunta y la izquierda contesta",
@@ -380,6 +313,17 @@
       "theory": "t10_bemol"
     },
     {
+      "id": "lp_down_by_station",
+      "title": "Down by the Station",
+      "subtitle": "Canción infantil tradicional · posición de Fa (pulgar en Fa); al final de dos frases baja al Do grave",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Básicos",
+      "requires": "b15_si_bemol",
+      "right": "{bpm=100} F4:1/4@1 F4:1/8@1 G4:1/8@2 A4:1/4@3 A4:1/4@3 G4:1/8@2 F4:1/8@1 G4:1/8@2 A4:1/8@3 F4:1/4@1 C4:1/4@1 A4:1/8@3 A4:1/8@3 A4:1/8@3 Bb4:1/8@4 C5:1/8@5 C5:1/8@5 C5:1/8@5 C5:1/8@5 Bb4:1/4@4 Bb4:1/8@4 C5:1/8@5 A4:1/2@3 F4:1/8@1 F4:1/8@1 F4:1/8@1 G4:1/8@2 A4:1/4@3 A4:1/4@3 G4:1/8@2 F4:1/8@1 G4:1/8@2 A4:1/8@3 F4:1/4@1 C4:1/4@1 F4:1/4@1 F4:1/4@1 C5:1/4@5 C5:1/4@5 G4:1/4@2 A4:1/4@3 F4:1/2@1",
+      "left": "F3+A3+C4:1 C3+E3+G3:1/2 F3+A3:1/2 F3+A3+C4:1 C3+E3+G3:1/2 F3+A3+C4:1/2 F3+A3+C4:1 C3+E3+G3:1/2 F3+A3:1/2 F3+A3+C4:1 C3+E3+G3:1/2 F3+A3+C4:1/2"
+    },
+    {
       "id": "lp_angels_on_high",
       "title": "Angels We Have Heard on High (Los ángeles en el cielo)",
       "subtitle": "Villancico tradicional francés · versión sencilla",
@@ -387,7 +331,7 @@
       "section": "lecciones",
       "group": "Básicos",
       "requires": "b15_si_bemol",
-      "right": "{bpm=96} E4:1/4@3 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2 E4:1/4@3 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2",
+      "right": "{bpm=96} E4:1/4 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2 E4:1/4 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2",
       "left": "C3+G3:3/4 _:1/4 G3:1/4 G3:1/4 C3:1/2 G3:1/4 F3:1/4 G3:1/4 _:1/4 G3:1/4 F3:1/4 E3:1/2 C3+G3:3/4 _:1/4 G3:1/4 G3:1/4 C3:1/2 G3:1/4 F3:1/4 G3:1/4 _:1/4 G3:1/4 F3:1/4 E3:1/2"
     },
     {
@@ -409,7 +353,7 @@
       "section": "lecciones",
       "group": "Básicos",
       "requires": "b16_quintas",
-      "right": "{bpm=96} {ts=2/4} C5:1/4@5 B4:3/16@4 A4:1/16@3 G4:3/8@2 F4:1/8@1 E4:1/4@3 D4:1/4@2 C4:3/8@1 G4:1/8@2 A4:3/8@3 A4:1/8@3 B4:3/8@4 B4:1/8@4 C5:1/2@5",
+      "right": "{bpm=96} {ts=2/4} C5:1/4 B4:3/16 A4:1/16 G4:3/8 F4:1/8 E4:1/4 D4:1/4 C4:3/8 G4:1/8 A4:3/8 A4:1/8 B4:3/8 B4:1/8 C5:1/2",
       "left": null
     },
     {
@@ -446,17 +390,6 @@
       "right": "{bpm=68} C4:1/4 C4:1/4 G4:1/4 G4:1/4 E4:1/4 E4:1/4 C4:1/2 D4:1/4 D4:1/4 F4:1/4 F4:1/4 E4:1/4 D4:1/4 C4:1/2 G4:1/4 G4:1/4 E4:1/4 E4:1/4 F4:1/4 F4:1/4 D4:1/2 E4:1/8 E4:1/8 E4:1/4 D4:1/8 D4:1/8 D4:1/4 C4:1/2 _:1/2 C4:1/4 E4:1/4 G4:1/4 E4:1/4 F4:1/4 D4:1/4 E4:1/2 G4:1/4 F4:1/4 E4:1/4 D4:1/4 C4:3/4 _:1/4",
       "left": null,
       "theory": "t46_pulso_tempo"
-    },
-    {
-      "id": "lp_stars_stripes",
-      "title": "Stars and Stripes Forever",
-      "subtitle": "Marcha de Sousa · versión sencilla",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "b19_marcha",
-      "right": "{bpm=108} {ts=2/4} {up=1/4} D5:1/4 D5:1/4 C5:1/8 B4:1/8 B4:1/4 A#4:1/8 B4:1/8 B4:1/2 B4:1/4 A#4:1/8 B4:1/8 B4:1/4 A#4:1/8 B4:1/8 D5:1/4 B4:1/8 D5:1/8 C5:1/2 A4:3/8 A4:1/8 A4:1/4 G#4:1/8 A4:1/8 A4:1/4 G#4:1/8 A4:1/8 C5:1/2 C5:1/4 B4:1/8 A4:1/8 B4:1/8 D5:3/8 E5:3/8 E5:1/8 A4:1/2 A4:1/4 D5:1/4 D5:1/4 C5:1/8 B4:1/8 B4:1/4 A#4:1/8 B4:1/8 B4:1/2 B4:1/4 A#4:1/8 B4:1/8 B4:1/4 A#4:1/8 B4:1/8 C5:1/8 B4:1/8 A4:1/8 F#4:1/8 A4:1/2 G4:3/8 G4:1/8 G4:1/4 F#4:1/8 G4:1/8 Bb4:1/4 A4:1/8 G4:1/8 G5:1/2 _:1/8 G4:1/8 A4:1/8 B4:1/8 D5:1/8 G4:1/8 A4:1/8 B4:1/8 D5:1/8 D4:1/8 E4:1/8 B4:1/8 A4:1/2 G4:1/4",
-      "left": null
     },
     {
       "id": "b20_repaso_basico",
@@ -850,17 +783,6 @@
       "theory": "t12_acordes"
     },
     {
-      "id": "lp_shenandoah",
-      "title": "Shenandoah",
-      "subtitle": "Canción tradicional americana · versión sencilla",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Intermedios",
-      "requires": "l10_acordes",
-      "right": "{bpm=66} {up=1/4} D4:1/4@1 G4:1/8 G4:1/8 G4:1/4 G4:1/8 A4:1/8 B4:1/8 C5:1/8 E5:1/4 D5:1/2 G5:1/8 F#5:1/8 E5:1/2 E5:1/8 D5:1/8 E5:1/8 D5:1/8 B4:1/4 D5:1/2 D5:1/4 E5:1/8 E5:1/8 E5:1/4 E5:1/8 B4:1/8 D5:1/8 B4:1/8 A4:1/4 G4:1/2 A4:1/4 B4:1/2 B4:1/8 G4:1/8 B4:1/8 E5:1/8 D5:3/4 G4:1/8 A4:1/8 B4:1/2 B4:1/8 G4:1/8 A4:1/4 G4:3/4",
-      "left": "{up=1/4} _:1/4 B3:1/8 B3:1/8 B3:1/4 B3:1/8 F#3:1/8 G3:1/8 A3:1/8 C4:1/4 B3:1/2 E4:1/8 D4:1/8 C4:1/2 C4:1/8 B3:1/8 C4:1/8 B3:1/8 G3:1/4 B3:1/2 B3:1/4 C4:1/8 C4:1/8 C4:1/4 C4:1/8 G3:1/8 B3:1/8 G3:1/8 F#3:1/4 E3:1/2 F#3:1/4 G3:1/2 G3:1/8 E3:1/8 G3:1/8 C4:1/8 B3:3/4 E3:1/8 F#3:1/8 G3:1/2 G3:1/8 B3:1/8 C4:1/4 G3+B3:3/4"
-    },
-    {
       "id": "i02_do_y_sol_izquierda",
       "title": "Do y Sol con la izquierda",
       "subtitle": "Cambiar de acorde sin levantar la mirada",
@@ -891,7 +813,7 @@
       "section": "lecciones",
       "group": "Intermedios",
       "requires": "i03_tres_acordes",
-      "right": "{bpm=104} A4:1/8@4 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 F#4:1/8@3 E4:3/8 F#4:1/8 E4:3/8 A4:1/8@4 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 E4:3/16@1 E4:1/16@2 F#4:1/8@3 E4:1/8@2 D4:1/4@1 _:1/4 D4:3/16@1 D4:1/16 F#4:1/8@2 A4:1/8 D5:1/2 B4:3/16@3 B4:1/16 D5:1/8 B4:1/8 A4:1/2 A4:1/8@4 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 E4:1/8@1 F#4:1/16@3 G4:1/16 F#4:1/8@3 E4:1/8@2 D4:1/4@1 D5:1/4",
+      "right": "{bpm=104} A4:1/8 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 F#4:1/8 E4:3/8 F#4:1/8 E4:3/8 A4:1/8 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 E4:3/16 E4:1/16 F#4:1/8 E4:1/8 D4:1/4 _:1/4 D4:3/16 D4:1/16 F#4:1/8 A4:1/8 D5:1/2 B4:3/16 B4:1/16 D5:1/8 B4:1/8 A4:1/2 A4:1/8 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 E4:1/8 F#4:1/16 G4:1/16 F#4:1/8 E4:1/8 D4:1/4 D5:1/4",
       "left": null
     },
     {
@@ -927,17 +849,6 @@
       "right": "{bpm=76} {ts=3/4} E4:3/4 G4:3/4 F4:3/4 D4:3/4 D4:3/4 F4:3/4 E4:3/4 C4:3/4 E4:1/4 F4:1/4 G4:1/4 A4:3/4 G4:3/4 E4:3/4 F4:1/4 E4:1/4 D4:1/4 G4:3/4 E4:3/4 C4:3/4",
       "left": "{ts=3/4} C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 G2:1/4 B2+D3:1/4 B2+D3:1/4 G2:1/4 B2+D3:1/4 B2+D3:1/4 G2:1/4 B2+D3:1/4 B2+D3:1/4 G2:1/4 B2+D3:1/4 B2+D3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 F2:1/4 A2+C3:1/4 A2+C3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 G2:1/4 B2+D3:1/4 B2+D3:1/4 G2:1/4 B2+D3:1/4 B2+D3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4",
       "theory": "t13_compas_tres"
-    },
-    {
-      "id": "lp_danubio_azul",
-      "title": "El Danubio azul",
-      "subtitle": "Johann Strauss hijo · versión sencilla",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Intermedios",
-      "requires": "i04_vals",
-      "right": "{bpm=120} {ts=3/4} C4:1/4@1 E4:1/4@3 G4:1/4@5 G4:1/4@5 _:1/4 G5:1/4@5 G5:1/4@5 _:1/4 E5:1/4@3 E5:1/4@3 _:1/4 C4:1/4@1 C4:1/4@1 E4:1/4@3 G4:1/4@5 G4:1/4@5 _:1/4 G5:1/4@5 G5:1/4@5 _:1/4 F5:1/4@4 F5:1/4@4 _:1/4 B3:1/4@1 B3:1/4@1 D4:1/4@2 A4:1/4@5 A4:1/4@5 _:1/4 A5:1/4@5 A5:1/4@5 _:1/4 F5:1/4@3 F5:1/4@3 _:1/4 B3:1/4@1 B3:1/4@1 D4:1/4@2 A4:1/4@5 A4:1/4@5 _:1/4 A5:1/4@5 A5:1/4@5 _:1/4 E5:1/4@2 E5:1/4@2 _:1/4 _:1/4",
-      "left": null
     },
     {
       "id": "i05_acordes_derecha",
@@ -1056,6 +967,17 @@
       "theory": "t22_la_menor"
     },
     {
+      "id": "lp_tres_gatitos",
+      "title": "Tres gatitos",
+      "subtitle": "Tradicional española · fácil",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Intermedios",
+      "requires": "i11_la_menor",
+      "right": "{bpm=120} C4:1/4 C4:1/4 _:1/2 E4:1/4 E4:1/4 C4:1/4 C4:1/4 D4:1/4 D4:1/4 _:1/2 C4:1 C4:1/4 C4:1/4 _:1/2 E4:1/4 E4:1/4 C4:1/4 C4:1/4 D4:1/4 D4:1/4 _:1/2 C4:1 C4:1/4 C4:1/4 _:1/2 E4:1/4 E4:1/4 C4:1/4 C4:1/4 D4:1/4 D4:1/4 _:1/2 C4:1 E4:1/2 C4:1/2 E4:1/2 C4:1/2 D4:1/4 D4:1/4 _:1/2 C4:1",
+      "left": "_:1/2 G3:1/4 G3:1/4 _:1 _:1/2 B3:1/4 B3:1/4 _:1 _:1/2 G3:1/2 _:1 _:1/2 B3:1/4 B3:1/4 _:1 _:1/2 G3:1/4 G3:1/4 _:1 _:1/2 B3:1/4 B3:1/4 _:1 _:1 _:1 _:1/2 B3:1/4 B3:1/4 _:1"
+    },
+    {
       "id": "lp_scarborough_fair",
       "title": "Scarborough Fair",
       "subtitle": "Balada tradicional inglesa · versión sencilla",
@@ -1063,7 +985,7 @@
       "section": "lecciones",
       "group": "Intermedios",
       "requires": "i11_la_menor",
-      "right": "{bpm=90} {ts=3/4} D4:1/2@1 D4:1/4 A4:1/4 A4:1/4 A4:1/4 E4:3/8 F4:1/8 E4:1/4 D4:3/4 D4:3/4 A4:1/2 C5:1/4 D5:1/2 C5:1/4 A4:1/4 B4:1/4 G4:1/4 A4:3/4 A4:1/2 D5:1/4 D5:1/2 D5:1/4 C5:1/2 A4:1/4 A4:1/4 G4:1/4 F4:1/4 E4:3/4 E4:3/4 D4:1/2 A4:1/4 G4:1/2 F4:1/4 E4:1/4 D4:1/4 C4:1/4 D4:3/4 D4:3/4",
+      "right": "{bpm=90} {ts=3/4} D4:1/2 D4:1/4 A4:1/4 A4:1/4 A4:1/4 E4:3/8 F4:1/8 E4:1/4 D4:3/4 D4:3/4 A4:1/2 C5:1/4 D5:1/2 C5:1/4 A4:1/4 B4:1/4 G4:1/4 A4:3/4 A4:1/2 D5:1/4 D5:1/2 D5:1/4 C5:1/2 A4:1/4 A4:1/4 G4:1/4 F4:1/4 E4:3/4 E4:3/4 D4:1/2 A4:1/4 G4:1/2 F4:1/4 E4:1/4 D4:1/4 C4:1/4 D4:3/4 D4:3/4",
       "left": null,
       "chords": "Dm Dm C Dm Dm F Dm G Dm Dm Dm F F C C Dm C C Dm Dm"
     },
@@ -1080,6 +1002,17 @@
       "theory": "t23_escala_sol"
     },
     {
+      "id": "lp_old_smoky",
+      "title": "On Top of Old Smoky",
+      "subtitle": "Canción tradicional de los Apalaches · fácil",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Intermedios",
+      "requires": "i12_escala_de_sol",
+      "right": "{bpm=96} {ts=3/4} {up=1/4} C4:1/4@1 C4:1/4@1 E4:1/4@2 G4:1/4@3 C5:3/4@5 A4:3/4@3 _:1/4 _:1/4 A4:1/4@3 F4:1/4@1 G4:1/4 A4:1/4 G4:3/4 G4:3/4 _:1/4 _:1/4 C4:1/4@1 C4:1/4 E4:1/4@3 G4:1/4@5 G4:3/4 D4:3/4@2 _:1/4 _:1/4 E4:1/4@3 F4:1/4@4 E4:1/4@3 D4:1/4@2 C4:1/4@1 E4:1/4@3 G4:1/4@5 F4:1/4@1 A4:1/4@3 C5:1/4@5 C5:1/2",
+      "left": "{ts=3/4} {up=1/4} _:1/4 _:3/4 F2:1/4@5 C3:1/4@2 F3:1/4@1 F2:1/4@5 C3:1/4@2 F3:1/4@1 F2:3/4 _:3/4 C3:1/4@5 G3:1/4@2 C4:1/4@1 C3:1/4@5 G3:1/4@2 C4:1/4@1 C3:3/4 _:3/4 G2:1/4@5 D3:1/4@2 G3:1/4@1 G2:1/4@5 D3:1/4@2 G3:1/4@1 G2:3/4 _:3/4 C3:1/4@5 G3:1/4@2 C4:1/4@1 F2:1/4@5 C3:1/4@2 F3:1/4@1 C3:1/2"
+    },
+    {
       "id": "i13_escala_de_fa",
       "title": "La escala de Fa",
       "subtitle": "Con un Si bemol: dedos 1-2-3-4 y el pulgar por debajo",
@@ -1092,6 +1025,18 @@
       "theory": "t24_escala_fa"
     },
     {
+      "id": "lp_kumbaya",
+      "title": "Kumbayá",
+      "subtitle": "Espiritual tradicional · fácil",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Intermedios",
+      "requires": "i13_escala_de_fa",
+      "right": "{bpm=108} {up=1/2} F4:1/4 A4:1/4 C5:3/8 C5:1/8 C5:1/2 _:1/2 D5:1/4 D5:1/4 C5:1 _:1/2 F4:1/4 A4:1/4 C5:3/8 C5:1/8 C5:1/2 _:1/2 Bb4:1/4 A4:1/4 G4:1 _:1/2 F4:1/4 A4:1/4 C5:3/8 C5:1/8 C5:1/2 _:1/2 D5:1/4 D5:1/4 C5:1 _:1/2 Bb4:1/2 A4:1/2 F4:1/2 _:1/2 G4:1/4 G4:1/4 F4:1 F4:1/2",
+      "left": "{up=1/2} _:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/2 _:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 E3:1/4 Bb3:1/4 C4:1/4 Bb3:1/4 E3:1/2 _:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/2 _:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 E3:1/4 Bb3:1/4 C4:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/2",
+      "chords": "F Bb/F F F F Bb/F C7/E C7/E F Bb/F F F F C7/E F F"
+    },
+    {
       "id": "i15_corcheas_dos_manos",
       "title": "Corcheas a dos manos",
       "subtitle": "La derecha corre y la izquierda va despacio",
@@ -1101,6 +1046,17 @@
       "requires": "i13_escala_de_fa",
       "right": "{bpm=80} C4:1/8 D4:1/8 E4:1/8 F4:1/8 G4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/8 E4:1/8 G4:1/8 E4:1/8 C4:1/2 D4:1/8 E4:1/8 F4:1/8 G4:1/8 A4:1/8 G4:1/8 F4:1/8 E4:1/8 D4:1/8 F4:1/8 A4:1/8 F4:1/8 D4:1/2 E4:1/8 F4:1/8 G4:1/8 A4:1/8 B4:1/8 A4:1/8 G4:1/8 F4:1/8 E4:1/8 G4:1/8 B4:1/8 G4:1/8 E4:1/2 C4:1/8 E4:1/8 G4:1/8 C5:1/8 B4:1/8 G4:1/8 F4:1/8 D4:1/8 C4:1",
       "left": "C3:1 C3:1/2 C3:1/2 D3:1 D3:1/2 D3:1/2 E3:1 E3:1/2 E3:1/2 C3:1/2 G2:1/2 C3:1"
+    },
+    {
+      "id": "lp_aura_lee",
+      "title": "Aura Lee",
+      "subtitle": "Canción tradicional norteamericana (G. R. Poulton)",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Intermedios",
+      "requires": "i15_corcheas_dos_manos",
+      "right": "{bpm=80} E4+G4:1/4 E4+C5:1/4 E4+B4:1/4 E4+C5:1/4 F#4+D5:1/4 F#4+A4:1/4 F#4+D5:1/2 F4+C5:1/4 F4+B4:1/4 F4+A4:1/4 F4+B4:1/4 E4+C5:1 E4+G4:1/4 E4+C5:1/4 E4+B4:1/4 E4+C5:1/4 F#4+D5:1/4 F#4+A4:1/4 F#4+D5:1/2 F4+C5:1/4 F4+B4:1/4 F4+A4:1/4 F4+B4:1/4 E4+C5:1 G4+E5:1/4 G4+E5:1/4 G4+E5:1/2 G#4+E5:1/4 G#4+E5:1/4 G#4+E5:1/2 A4+E5:1/4 A4+D5:1/4 Ab4+C5:1/4 Ab4+D5:1/4 E4+C5:1 G4+E5:1/4 G4+E5:1/4 A4+F5:1/4 G4+E5:1/4 F#4+D5:1/4 F#4+A4:1/4 F#4+D5:1/2 F4+C5:1/4 F4+B4:1/4 G4+E5:1/4 F4+D5:1/4 E4+C5:1",
+      "left": "C3:1 D3:1 G2:1 C3:1 C3:1 D3:1 G2:1 C3:1 C3:1 E3:1 F3:1/2 F3:1/2 C3:1 C3:1 D3:1 G2:1 C3:1"
     },
     {
       "id": "i18_progresion_pop",
@@ -1138,6 +1094,17 @@
       "theory": "t37_frases"
     },
     {
+      "id": "lp_stars_stripes",
+      "title": "Stars and Stripes Forever",
+      "subtitle": "Marcha de Sousa · versión sencilla",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Intermedios",
+      "requires": "i21_marcha_do",
+      "right": "{bpm=108} {ts=2/4} {up=1/4} D5:1/4 D5:1/4 C5:1/8 B4:1/8 B4:1/4 A#4:1/8 B4:1/8 B4:1/2 B4:1/4 A#4:1/8 B4:1/8 B4:1/4 A#4:1/8 B4:1/8 D5:1/4 B4:1/8 D5:1/8 C5:1/2 A4:3/8 A4:1/8 A4:1/4 G#4:1/8 A4:1/8 A4:1/4 G#4:1/8 A4:1/8 C5:1/2 C5:1/4 B4:1/8 A4:1/8 B4:1/8 D5:3/8 E5:3/8 E5:1/8 A4:1/2 A4:1/4 D5:1/4 D5:1/4 C5:1/8 B4:1/8 B4:1/4 A#4:1/8 B4:1/8 B4:1/2 B4:1/4 A#4:1/8 B4:1/8 B4:1/4 A#4:1/8 B4:1/8 C5:1/8 B4:1/8 A4:1/8 F#4:1/8 A4:1/2 G4:3/8 G4:1/8 G4:1/4 F#4:1/8 G4:1/8 Bb4:1/4 A4:1/8 G4:1/8 G5:1/2 _:1/8 G4:1/8 A4:1/8 B4:1/8 D5:1/8 G4:1/8 A4:1/8 B4:1/8 D5:1/8 D4:1/8 E4:1/8 B4:1/8 A4:1/2 G4:1/4",
+      "left": null
+    },
+    {
       "id": "lp_saints",
       "title": "When the Saints Go Marching In",
       "subtitle": "Espiritual tradicional · versión sencilla",
@@ -1145,7 +1112,7 @@
       "section": "lecciones",
       "group": "Intermedios",
       "requires": "i21_marcha_do",
-      "right": "{bpm=100} {up=3/4} C4:1/4@1 E4:1/4@3 F4:1/4@4 G4:1@5 _:1/4 C4:1/4@1 E4:1/4@3 F4:1/4@4 G4:1@5 _:1/4 C4:1/4@1 E4:1/4@3 F4:1/4@4 G4:1/2@5 E4:1/2@3 C4:1/2@1 E4:1/2@3 D4:1@2 _:1/4 E4:1/4@3 E4:1/4@3 D4:1/4@2 C4:3/4@1 C4:1/4@1 E4:1/2@3 G4:1/4@5 G4:1/4@5 G4:1/4@5 F4:3/4@4 F4:1/4 _:1/4 E4:1/4@3 F4:1/4@4 G4:1/2@5 E4:1/2@3 C4:1/2@1 D4:1/2@2 C4:1@1",
+      "right": "{bpm=100} {up=3/4} C4:1/4 E4:1/4 F4:1/4 G4:1 _:1/4 C4:1/4 E4:1/4 F4:1/4 G4:1 _:1/4 C4:1/4 E4:1/4 F4:1/4 G4:1/2 E4:1/2 C4:1/2 E4:1/2 D4:1 _:1/4 E4:1/4 E4:1/4 D4:1/4 C4:3/4 C4:1/4 E4:1/2 G4:1/4 G4:1/4 G4:1/4 F4:3/4 F4:1/4 _:1/4 E4:1/4 F4:1/4 G4:1/2 E4:1/2 C4:1/2 D4:1/2 C4:1",
       "left": null
     },
     {
@@ -1171,17 +1138,6 @@
       "right": "{bpm=75} {ts=2/4} C4:1/8 C4:1/8 E4:1/8 E4:1/8 G4:1/4 G4:1/4 A4:1/8 A4:1/8 G4:1/8 F4:1/8 E4:1/4 E4:1/4 D4:1/8 D4:1/8 F4:1/8 F4:1/8 A4:1/4 A4:1/4 G4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/2",
       "left": "{ts=2/4} C3:1/4 G3:1/4 C3:1/4 G3:1/4 F3:1/4 C3:1/4 C3:1/4 G3:1/4 G2:1/4 D3:1/4 G2:1/4 D3:1/4 G2:1/4 G2:1/4 C3:1/2",
       "theory": "t54_tresillo"
-    },
-    {
-      "id": "lp_can_can",
-      "title": "Can-Can",
-      "subtitle": "Offenbach · Orfeo en los infiernos · versión sencilla",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Intermedios",
-      "requires": "i23_polca",
-      "right": "{bpm=132} {ts=2/4} G4:1/8@1 D5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 C5:1/8@1 C5:1/8@1 E5:1/8@3 F5:1/8@1 A5:1/8@3 C6:1/8@5 A5:1/8@3 A5:1/8@3 G5:1/8@2 G5:1/4@2 A5:1/8@5 B4:1/8@1 B4:1/8@1 A5:1/8@5 G5:1/8@4 C5:1/8@1 C5:1/8@1 E5:1/8@3 E5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 G4:1/8@1 D5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 C5:1/8@1 C5:1/8@1 E5:1/8@3 F5:1/8@1 A5:1/8@3 C6:1/8@5 A5:1/8@3 A5:1/8@3 G5:1/8@2 G5:1/4@2 A5:1/8@5 B4:1/8@1 B4:1/8@1 A5:1/8@5 G5:1/8@4 C5:1/8@1 C5:1/8@1 E5:1/8@3 E5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 D5:1/8@2 C5:1/8@1 C5:1/4@3 E5:1/4@5 C5:1/4@3 A4:1/4@2 G4:1/4@1 G4:1/8@5 D4:1/8@2 E4:1/8@3 F4:1/8@4 E4:1/8@3 D4:1/8@2 C4:1/4@1 E5:1/4@5 C5:1/4@3 A4:1/4@2 G4:1/4@1 F#4:1/8@2 G4:1/8@1 A4:1/8@2 B4:1/8@3 D5:1/8@5 C5:1/8@4 C5:1/4@4",
-      "left": null
     },
     {
       "id": "i24_blues",
@@ -1247,7 +1203,7 @@
       "section": "lecciones",
       "group": "Intermedios",
       "requires": "i28_danza_seis_por_ocho",
-      "right": "{bpm=90} {ts=6/8} C4:1/8@1 G4:1/8@5 G4:1/8 G4:1/8 F4:1/16@4 E4:1/16@3 D4:1/16@2 C4:1/16@1 C4:1/8@1 A4:1/8@5 A4:1/8 A4:1/8 _:1/8 _:1/8 C4:1/8@1 G4:1/8@5 G4:1/8 G4:1/8 F4:1/16@4 E4:1/16@3 D4:1/16@2 C4:1/16@1 D4:1/8@2 D4:1/8@2 E4:1/8@3 D4:1/8@2 _:1/8 _:1/8 C4:1/8@1 G4:1/8@5 G4:1/8 G4:1/8 F4:1/16@4 E4:1/16@3 D4:1/16@2 C4:1/16@1 C4:1/8@1 A4:1/8@5 A4:1/8 A4:1/8 _:1/8 _:1/8 C4:1/8@1 G4:1/8@5 G4:1/8 G4:1/8 F4:1/16@4 E4:1/16@3 D4:1/16@2 C4:1/16@1 F4:1/8@4 E4:1/8@3 D4:1/8@2 C4:1/8@1 _:1/8 _:1/8",
+      "right": "{bpm=90} {ts=6/8} C4:1/8 G4:1/8 G4:1/8 G4:1/8 F4:1/16 E4:1/16 D4:1/16 C4:1/16 C4:1/8 A4:1/8 A4:1/8 A4:1/8 _:1/8 _:1/8 C4:1/8 G4:1/8 G4:1/8 G4:1/8 F4:1/16 E4:1/16 D4:1/16 C4:1/16 D4:1/8 D4:1/8 E4:1/8 D4:1/8 _:1/8 _:1/8 C4:1/8 G4:1/8 G4:1/8 G4:1/8 F4:1/16 E4:1/16 D4:1/16 C4:1/16 C4:1/8 A4:1/8 A4:1/8 A4:1/8 _:1/8 _:1/8 C4:1/8 G4:1/8 G4:1/8 G4:1/8 F4:1/16 E4:1/16 D4:1/16 C4:1/16 F4:1/8 E4:1/8 D4:1/8 C4:1/8 _:1/8 _:1/8",
       "left": null
     },
     {
@@ -1294,6 +1250,17 @@
       "requires": "i31_posicion_de_re",
       "right": "{bpm=92} A4:1/4 B4:1/4 C#5:1/4 A4:1/4 C#5:1/4 D5:1/4 E5:1/4 C#5:1/4 E5:1/4 D5:1/4 C#5:1/4 B4:1/4 A4:1/4 B4:1/4 C#5:1/4 D5:1/4 E5:1/4 D5:1/4 C#5:1/4 B4:1/4 C#5:1/4 D5:1/4 C#5:1/4 B4:1/4 A4:1/4 C#5:1/4 E5:1/4 C#5:1/4 A4:1",
       "left": "A3:1/2 E4:1/2 A3:1/2 E4:1/2 A3:1/2 E4:1/2 A3:1/2 E4:1/2 A3:1/2 E4:1/2 A3:1/2 E4:1/2 A3:1/2 E4:1/2 A3:1"
+    },
+    {
+      "id": "lp_shenandoah",
+      "title": "Shenandoah",
+      "subtitle": "Canción tradicional americana · versión sencilla",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Intermedios",
+      "requires": "i32_posicion_de_la",
+      "right": "{bpm=66} {up=1/4} D4:1/4 G4:1/8 G4:1/8 G4:1/4 G4:1/8 A4:1/8 B4:1/8 C5:1/8 E5:1/4 D5:1/2 G5:1/8 F#5:1/8 E5:1/2 E5:1/8 D5:1/8 E5:1/8 D5:1/8 B4:1/4 D5:1/2 D5:1/4 E5:1/8 E5:1/8 E5:1/4 E5:1/8 B4:1/8 D5:1/8 B4:1/8 A4:1/4 G4:1/2 A4:1/4 B4:1/2 B4:1/8 G4:1/8 B4:1/8 E5:1/8 D5:3/4 G4:1/8 A4:1/8 B4:1/2 B4:1/8 G4:1/8 A4:1/4 G4:3/4",
+      "left": "{up=1/4} _:1/4 B3:1/8 B3:1/8 B3:1/4 B3:1/8 F#3:1/8 G3:1/8 A3:1/8 C4:1/4 B3:1/2 E4:1/8 D4:1/8 C4:1/2 C4:1/8 B3:1/8 C4:1/8 B3:1/8 G3:1/4 B3:1/2 B3:1/4 C4:1/8 C4:1/8 C4:1/4 C4:1/8 G3:1/8 B3:1/8 G3:1/8 F#3:1/4 E3:1/2 F#3:1/4 G3:1/2 G3:1/8 E3:1/8 G3:1/8 C4:1/8 B3:3/4 E3:1/8 F#3:1/8 G3:1/2 G3:1/8 B3:1/8 C4:1/4 G3+B3:3/4"
     },
     {
       "id": "i33_posicion_de_mi",
@@ -1396,6 +1363,17 @@
       "left": "{ts=6/8} C3:3/8 G3:3/8 D3:3/8 A3:3/8 E3:3/8 B3:3/8 C3:3/8 G3:3/8 F3:3/8 C4:3/8 G3:3/8 D4:3/8 C3:3/8 G3:3/8 C3:3/4 G3:3/8 D4:3/8 A3:3/8 E4:3/8 B3:3/8 F#4:3/8 G3:3/8 D4:3/8 C4:3/8 G4:3/8 D4:3/8 A4:3/8 G3:3/8 D4:3/8 G3:3/4 C3:3/8 G3:3/8 D3:3/8 A3:3/8 E3:3/8 B3:3/8 C3:3/8 G3:3/8 F3:3/8 C4:3/8 G3:3/8 D4:3/8 C3:3/8 G3:3/8 C3:3/4"
     },
     {
+      "id": "lp_danubio_azul",
+      "title": "El Danubio azul",
+      "subtitle": "Johann Strauss hijo · versión sencilla",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Intermedios",
+      "requires": "i41_danza_larga",
+      "right": "{bpm=120} {ts=3/4} C4:1/4 E4:1/4 G4:1/4 G4:1/4 _:1/4 G5:1/4 G5:1/4 _:1/4 E5:1/4 E5:1/4 _:1/4 C4:1/4 C4:1/4 E4:1/4 G4:1/4 G4:1/4 _:1/4 G5:1/4 G5:1/4 _:1/4 F5:1/4 F5:1/4 _:1/4 B3:1/4 B3:1/4 D4:1/4 A4:1/4 A4:1/4 _:1/4 A5:1/4 A5:1/4 _:1/4 F5:1/4 F5:1/4 _:1/4 B3:1/4 B3:1/4 D4:1/4 A4:1/4 A4:1/4 _:1/4 A5:1/4 A5:1/4 _:1/4 E5:1/4 E5:1/4 _:1/4 _:1/4",
+      "left": null
+    },
+    {
       "id": "l09_manos_en_paralelo_pun",
       "title": "Manos en paralelo · ritmo punteado",
       "subtitle": "Lo mismo con ritmo saltarín: larga y corta",
@@ -1474,6 +1452,17 @@
       "theory": "t48_lineas_adicionales"
     },
     {
+      "id": "lp_can_can",
+      "title": "Can-Can",
+      "subtitle": "Offenbach · Orfeo en los infiernos · versión sencilla",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Avanzados",
+      "requires": "a01_escala_dos_octavas",
+      "right": "{bpm=132} {ts=2/4} G4:1/8 D5:1/8 D5:1/8 E5:1/8 D5:1/8 C5:1/8 C5:1/8 E5:1/8 F5:1/8 A5:1/8 C6:1/8 A5:1/8 A5:1/8 G5:1/8 G5:1/4 A5:1/8 B4:1/8 B4:1/8 A5:1/8 G5:1/8 C5:1/8 C5:1/8 E5:1/8 E5:1/8 D5:1/8 E5:1/8 D5:1/8 E5:1/8 D5:1/8 E5:1/8 D5:1/8 G4:1/8 D5:1/8 D5:1/8 E5:1/8 D5:1/8 C5:1/8 C5:1/8 E5:1/8 F5:1/8 A5:1/8 C6:1/8 A5:1/8 A5:1/8 G5:1/8 G5:1/4 A5:1/8 B4:1/8 B4:1/8 A5:1/8 G5:1/8 C5:1/8 C5:1/8 E5:1/8 E5:1/8 D5:1/8 E5:1/8 D5:1/8 D5:1/8 C5:1/8 C5:1/4 E5:1/4 C5:1/4 A4:1/4 G4:1/4 G4:1/8 D4:1/8 E4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/4 E5:1/4 C5:1/4 A4:1/4 G4:1/4 F#4:1/8 G4:1/8 A4:1/8 B4:1/8 D5:1/8 C5:1/8 C5:1/4",
+      "left": null
+    },
+    {
       "id": "a02_escala_manos_juntas",
       "title": "Escala con las dos manos",
       "subtitle": "La escala de Do con las dos manos a la vez",
@@ -1515,7 +1504,7 @@
       "section": "lecciones",
       "group": "Avanzados",
       "requires": "a04_arpegios_largos",
-      "right": "{bpm=50} E4:3/8@3 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 G4:3/8 E4:1/8 C4:1 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 D4:3/8 C4:1/8 C4:1 A4:3/8 C5:1/8 C5:1/2 B4:1/4 G4:1/4 A4:1/2 A4:1/4 C5:1/4 B4:1/4 G4:1/4 A4:3/4 _:1/4 A4:3/8 C5:1/8 C5:1/2 B4:1/4 G4:1/4 A4:1/2 A4:1/4 C5:1/4 B4:1/4 G4:1/4 A4:3/4 _:1/4 E4:3/8@3 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 G4:3/8 E4:1/8 C4:1 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 D4:3/8 C4:1/8 C4:1",
+      "right": "{bpm=50} E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 G4:3/8 E4:1/8 C4:1 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 D4:3/8 C4:1/8 C4:1 A4:3/8 C5:1/8 C5:1/2 B4:1/4 G4:1/4 A4:1/2 A4:1/4 C5:1/4 B4:1/4 G4:1/4 A4:3/4 _:1/4 A4:3/8 C5:1/8 C5:1/2 B4:1/4 G4:1/4 A4:1/2 A4:1/4 C5:1/4 B4:1/4 G4:1/4 A4:3/4 _:1/4 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 G4:3/8 E4:1/8 C4:1 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 D4:3/8 C4:1/8 C4:1",
       "left": "C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 G3:1/4 G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 G3:1/4 G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/2 F3:1/4 C3:1/4 F3:1/2 G3:1/2 F3:1/2 F3:1/2 G3:1/2 F3:1/2 F3:1/4 _:1/4 F3:1/4 C3:1/4 F3:1/2 G3:1/2 F3:1/2 F3:1/2 G3:1/2 F3:1/2 F3:1/4 _:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 G3:1/4 G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 G3:1/4 G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/2"
     },
     {
@@ -1811,8 +1800,8 @@
       "section": "lecciones",
       "group": "Avanzados",
       "requires": "a28_la_menor_dos_manos",
-      "right": "{bpm=88} {ts=2/4} D4:1/8@1 E4:1/8 F4:1/8 G4:1/8 A4:1/8@5 F4:1/8@3 A4:1/4@5 G#4:1/8@4 E4:1/8@2 G#4:1/4@4 G4:1/8@4 Eb4:1/8@2 G4:1/4@4 D4:1/8@1 E4:1/8 F4:1/8 G4:1/8 A4:1/8@5 F4:1/8@1 A4:1/8@2 D5:1/8@5 C5:1/8@4 A4:1/8@2 F4:1/8@1 A4:1/8@2 C5:1/2@4 D4:1/8@1 E4:1/8 F4:1/8 G4:1/8 A4:1/8@5 F4:1/8@3 A4:1/4@5 G#4:1/8@4 E4:1/8@2 G#4:1/4@4 G4:1/8@4 Eb4:1/8@2 G4:1/4@4 D4:1/8@1 E4:1/8 F4:1/8 G4:1/8 A4:1/8@5 F4:1/8@1 A4:1/8@2 D5:1/8@5 C#5:1/8@4 B4:1/8 C#5:1/4 D5:1/2@5",
-      "left": "{ts=2/4} D3:1/2@5 F3:1/2@3 E3:1/2@4 G3:1/2@2 D3:1/2@5 F3:1/2@3 A3:1/2@1 F3:1/2@3 D3:1/2@5 F3:1/2@3 E3:1/2@4 G3:1/2@2 D3:1/2@5 F3:1/2@3 E3:1/2@4 D3:1/2@5"
+      "right": "{bpm=88} {ts=2/4} D4:1/8 E4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/8 A4:1/4 G#4:1/8 E4:1/8 G#4:1/4 G4:1/8 Eb4:1/8 G4:1/4 D4:1/8 E4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/8 A4:1/8 D5:1/8 C5:1/8 A4:1/8 F4:1/8 A4:1/8 C5:1/2 D4:1/8 E4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/8 A4:1/4 G#4:1/8 E4:1/8 G#4:1/4 G4:1/8 Eb4:1/8 G4:1/4 D4:1/8 E4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/8 A4:1/8 D5:1/8 C#5:1/8 B4:1/8 C#5:1/4 D5:1/2",
+      "left": "{ts=2/4} D3:1/2 F3:1/2 E3:1/2 G3:1/2 D3:1/2 F3:1/2 A3:1/2 F3:1/2 D3:1/2 F3:1/2 E3:1/2 G3:1/2 D3:1/2 F3:1/2 E3:1/2 D3:1/2"
     },
     {
       "id": "a29_re_menor_dos_manos",
@@ -1856,8 +1845,8 @@
       "section": "lecciones",
       "group": "Avanzados",
       "requires": "a31_rondo_en_do",
-      "right": "{bpm=72} {ts=2/4} A4:1/8@2 Bb4:1/8 A4:1/8 G4:1/8@1 F#4:1/4@3 F#4:1/4 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/4@1 D4:1/4 A4:1/8@2 Bb4:1/8 A4:1/8 G4:1/8@1 F#4:1/4@3 F#4:1/4 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/4@1 D4:1/4 D4:1/4@1 D4:1/8 Eb4:1/8@2 D4:1/4@1 F#4:1/4@3 G4:1/4@4 A4:1/4 G4:1/4@4 F#4:1/4 D4:1/4@1 D4:1/8 Eb4:1/8@2 D4:1/4@1 F#4:1/8@3 G4:1/8 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/2@1 A4:1/8@2 Bb4:1/8 A4:1/8 G4:1/8@1 F#4:1/4@3 F#4:1/4 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/4@1 D4:1/4 A4:1/8@2 Bb4:1/8 A4:1/8 G4:1/8@1 F#4:1/4@3 F#4:1/4 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/4@1 D4:1/4 D4:1/4@1 D4:1/8 Eb4:1/8@2 D4:1/4@1 F#4:1/4@3 G4:1/4@4 A4:1/4 G4:1/4@4 F#4:1/4 D4:1/4@1 D4:1/8 Eb4:1/8@2 D4:1/4@1 F#4:1/8@3 G4:1/8 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/2@1",
-      "left": "{ts=2/4} D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/2@5 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/2@5"
+      "right": "{bpm=72} {ts=2/4} A4:1/8 Bb4:1/8 A4:1/8 G4:1/8 F#4:1/4 F#4:1/4 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/4 D4:1/4 A4:1/8 Bb4:1/8 A4:1/8 G4:1/8 F#4:1/4 F#4:1/4 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/4 D4:1/4 D4:1/4 D4:1/8 Eb4:1/8 D4:1/4 F#4:1/4 G4:1/4 A4:1/4 G4:1/4 F#4:1/4 D4:1/4 D4:1/8 Eb4:1/8 D4:1/4 F#4:1/8 G4:1/8 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/2 A4:1/8 Bb4:1/8 A4:1/8 G4:1/8 F#4:1/4 F#4:1/4 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/4 D4:1/4 A4:1/8 Bb4:1/8 A4:1/8 G4:1/8 F#4:1/4 F#4:1/4 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/4 D4:1/4 D4:1/4 D4:1/8 Eb4:1/8 D4:1/4 F#4:1/4 G4:1/4 A4:1/4 G4:1/4 F#4:1/4 D4:1/4 D4:1/8 Eb4:1/8 D4:1/4 F#4:1/8 G4:1/8 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/2",
+      "left": "{ts=2/4} D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/2 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/2"
     },
     {
       "id": "a32_gran_sonatina",
@@ -1901,7 +1890,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=96} {ts=3/4} F4:1/4@2 F4:1/4 G4:1/4 E4:3/8 F4:1/8 G4:1/4 A4:1/4 A4:1/4 Bb4:1/4 A4:3/8 G4:1/8 F4:1/4 G4:1/4 F4:1/4 E4:1/4 F4:3/4",
+      "right": "{bpm=96} {ts=3/4} F4:1/4 F4:1/4 G4:1/4 E4:3/8 F4:1/8 G4:1/4 A4:1/4 A4:1/4 Bb4:1/4 A4:3/8 G4:1/8 F4:1/4 G4:1/4 F4:1/4 E4:1/4 F4:3/4",
       "left": null
     },
     {
@@ -1912,7 +1901,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=96} E4:1/4@3 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2 E4:1/4@3 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2",
+      "right": "{bpm=96} E4:1/4 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2 E4:1/4 E4:1/4 E4:1/4 G4:1/4 G4:3/8 F4:1/8 E4:1/2 E4:1/4 D4:1/4 E4:1/4 G4:1/4 E4:3/8 D4:1/8 C4:1/2",
       "left": "C3+G3:3/4 _:1/4 G3:1/4 G3:1/4 C3:1/2 G3:1/4 F3:1/4 G3:1/4 _:1/4 G3:1/4 F3:1/4 E3:1/2 C3+G3:3/4 _:1/4 G3:1/4 G3:1/4 C3:1/2 G3:1/4 F3:1/4 G3:1/4 _:1/4 G3:1/4 F3:1/4 E3:1/2"
     },
     {
@@ -1934,8 +1923,8 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=80} {ts=2/4} F4:1/4@4 D4:1/8@2 F4:1/8@4 E4:1/4@3 C4:1/4@1 F4:1/8@4 F4:1/8 D4:1/8@2 F4:1/8@4 E4:1/4@3 C4:1/4@1 F4:1/8@4 F4:1/8 D4:1/8@2 F4:1/8@4 E4:1/8@3 E4:1/8 C4:1/4@1 F4:1/8@4 F4:1/8 D4:1/8@2 F4:1/8@4 E4:1/8@3 E4:1/8 C4:1/4@1 F4:1/4@4 D4:1/8@2 F4:1/8@4 E4:1/4@3 C4:1/4@1 F4:1/8@4 F4:1/8 D4:1/8@2 F4:1/8@4 E4:1/4@3 C4:1/4@1 F4:1/8@4 F4:1/8 D4:1/8@2 F4:1/8@4 E4:1/8@3 E4:1/8 C4:1/4@1 F4:1/8@4 F4:1/8 D4:1/8@2 F4:1/8@4 E4:1/8@3 E4:1/8 C4:1/4@1",
-      "left": "{ts=2/4} D3:1/2@4 C3:1/2@5 D3:1/2@4 C3:1/2@5 D3:1/2@4 C3:1/2@5 D3:1/2@4 C3:1/2@5 D3:1/2@4 C3:1/2@5 D3:1/2@4 C3:1/2@5 D3:1/2@4 C3:1/2@5 D3:1/2@4 C3:1/2@5"
+      "right": "{bpm=80} {ts=2/4} F4:1/4 D4:1/8 F4:1/8 E4:1/4 C4:1/4 F4:1/8 F4:1/8 D4:1/8 F4:1/8 E4:1/4 C4:1/4 F4:1/8 F4:1/8 D4:1/8 F4:1/8 E4:1/8 E4:1/8 C4:1/4 F4:1/8 F4:1/8 D4:1/8 F4:1/8 E4:1/8 E4:1/8 C4:1/4 F4:1/4 D4:1/8 F4:1/8 E4:1/4 C4:1/4 F4:1/8 F4:1/8 D4:1/8 F4:1/8 E4:1/4 C4:1/4 F4:1/8 F4:1/8 D4:1/8 F4:1/8 E4:1/8 E4:1/8 C4:1/4 F4:1/8 F4:1/8 D4:1/8 F4:1/8 E4:1/8 E4:1/8 C4:1/4",
+      "left": "{ts=2/4} D3:1/2 C3:1/2 D3:1/2 C3:1/2 D3:1/2 C3:1/2 D3:1/2 C3:1/2 D3:1/2 C3:1/2 D3:1/2 C3:1/2 D3:1/2 C3:1/2 D3:1/2 C3:1/2"
     },
     {
       "id": "pa_camptown_races",
@@ -1945,7 +1934,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=104} A4:1/8@4 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 F#4:1/8@3 E4:3/8 F#4:1/8 E4:3/8 A4:1/8@4 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 E4:3/16@1 E4:1/16@2 F#4:1/8@3 E4:1/8@2 D4:1/4@1 _:1/4 D4:3/16@1 D4:1/16 F#4:1/8@2 A4:1/8 D5:1/2 B4:3/16@3 B4:1/16 D5:1/8 B4:1/8 A4:1/2 A4:1/8@4 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 E4:1/8@1 F#4:1/16@3 G4:1/16 F#4:1/8@3 E4:1/8@2 D4:1/4@1 D5:1/4",
+      "right": "{bpm=104} A4:1/8 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 F#4:1/8 E4:3/8 F#4:1/8 E4:3/8 A4:1/8 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 E4:3/16 E4:1/16 F#4:1/8 E4:1/8 D4:1/4 _:1/4 D4:3/16 D4:1/16 F#4:1/8 A4:1/8 D5:1/2 B4:3/16 B4:1/16 D5:1/8 B4:1/8 A4:1/2 A4:1/8 A4:1/8 F#4:1/8 A4:1/8 B4:1/8 A4:1/8 F#4:1/4 E4:1/8 F#4:1/16 G4:1/16 F#4:1/8 E4:1/8 D4:1/4 D5:1/4",
       "left": null
     },
     {
@@ -1956,7 +1945,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=132} {ts=2/4} G4:1/8@1 D5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 C5:1/8@1 C5:1/8@1 E5:1/8@3 F5:1/8@1 A5:1/8@3 C6:1/8@5 A5:1/8@3 A5:1/8@3 G5:1/8@2 G5:1/4@2 A5:1/8@5 B4:1/8@1 B4:1/8@1 A5:1/8@5 G5:1/8@4 C5:1/8@1 C5:1/8@1 E5:1/8@3 E5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 G4:1/8@1 D5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 C5:1/8@1 C5:1/8@1 E5:1/8@3 F5:1/8@1 A5:1/8@3 C6:1/8@5 A5:1/8@3 A5:1/8@3 G5:1/8@2 G5:1/4@2 A5:1/8@5 B4:1/8@1 B4:1/8@1 A5:1/8@5 G5:1/8@4 C5:1/8@1 C5:1/8@1 E5:1/8@3 E5:1/8@3 D5:1/8@2 E5:1/8@3 D5:1/8@2 D5:1/8@2 C5:1/8@1 C5:1/4@3 E5:1/4@5 C5:1/4@3 A4:1/4@2 G4:1/4@1 G4:1/8@5 D4:1/8@2 E4:1/8@3 F4:1/8@4 E4:1/8@3 D4:1/8@2 C4:1/4@1 E5:1/4@5 C5:1/4@3 A4:1/4@2 G4:1/4@1 F#4:1/8@2 G4:1/8@1 A4:1/8@2 B4:1/8@3 D5:1/8@5 C5:1/8@4 C5:1/4@4",
+      "right": "{bpm=132} {ts=2/4} G4:1/8 D5:1/8 D5:1/8 E5:1/8 D5:1/8 C5:1/8 C5:1/8 E5:1/8 F5:1/8 A5:1/8 C6:1/8 A5:1/8 A5:1/8 G5:1/8 G5:1/4 A5:1/8 B4:1/8 B4:1/8 A5:1/8 G5:1/8 C5:1/8 C5:1/8 E5:1/8 E5:1/8 D5:1/8 E5:1/8 D5:1/8 E5:1/8 D5:1/8 E5:1/8 D5:1/8 G4:1/8 D5:1/8 D5:1/8 E5:1/8 D5:1/8 C5:1/8 C5:1/8 E5:1/8 F5:1/8 A5:1/8 C6:1/8 A5:1/8 A5:1/8 G5:1/8 G5:1/4 A5:1/8 B4:1/8 B4:1/8 A5:1/8 G5:1/8 C5:1/8 C5:1/8 E5:1/8 E5:1/8 D5:1/8 E5:1/8 D5:1/8 D5:1/8 C5:1/8 C5:1/4 E5:1/4 C5:1/4 A4:1/4 G4:1/4 G4:1/8 D4:1/8 E4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/4 E5:1/4 C5:1/4 A4:1/4 G4:1/4 F#4:1/8 G4:1/8 A4:1/8 B4:1/8 D5:1/8 C5:1/8 C5:1/4",
       "left": null
     },
     {
@@ -1967,8 +1956,8 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=126} {ts=3/4} {up=1/4} G4:1/4@4 A4:1/2@5 G4:1/4 F4:1/2@3 E4:1/4 F4:1/4@3 D4:1/2@1 _:1/4 D4:1/4@1 E4:1/4 F4:1/2@3 G4:1/4 A4:1/2@5 G4:1/4 E4:3/4@2 _:1/2 G4:1/4@2 C5:1/2@5 G4:1/4@2 G4:1/4 F4:1/4@1 E4:1/4@2 F4:1/4@3 D4:1/2@1 _:1/4 D4:1/4@1 E4:1/4 F4:1/2@3 G4:1/4 A4:1/2@5 G4:1/4 C4:3/4@1 C4:1/2 G4:1/4@4 A4:1/2@5 G4:1/4 F4:1/2@3 E4:1/4 F4:1/4@3 D4:1/2@1 _:1/4 D4:1/4@1 E4:1/4 F4:1/2@3 G4:1/4 A4:1/2@5 G4:1/4 E4:3/4@2 _:1/2 G4:1/4@2 C5:1/2@5 G4:1/4@2 G4:1/4 F4:1/4@1 E4:1/4@2 F4:1/4@3 D4:1/2@1 _:1/4 D4:1/4@1 E4:1/4 F4:1/2@3 G4:1/4 A4:1/2@5 G4:1/4 C4:3/4@1 C4:1/2",
-      "left": "{ts=3/4} {up=1/4} _:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/2 _:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 B2:1/4@5 F3+G3:1/4 F3+G3:1/4 C3:1/4@5 E3+G3:1/4 E3+G3:1/4 C3:1/2",
+      "right": "{bpm=126} {ts=3/4} {up=1/4} G4:1/4 A4:1/2 G4:1/4 F4:1/2 E4:1/4 F4:1/4 D4:1/2 _:1/4 D4:1/4 E4:1/4 F4:1/2 G4:1/4 A4:1/2 G4:1/4 E4:3/4 _:1/2 G4:1/4 C5:1/2 G4:1/4 G4:1/4 F4:1/4 E4:1/4 F4:1/4 D4:1/2 _:1/4 D4:1/4 E4:1/4 F4:1/2 G4:1/4 A4:1/2 G4:1/4 C4:3/4 C4:1/2 G4:1/4 A4:1/2 G4:1/4 F4:1/2 E4:1/4 F4:1/4 D4:1/2 _:1/4 D4:1/4 E4:1/4 F4:1/2 G4:1/4 A4:1/2 G4:1/4 E4:3/4 _:1/2 G4:1/4 C5:1/2 G4:1/4 G4:1/4 F4:1/4 E4:1/4 F4:1/4 D4:1/2 _:1/4 D4:1/4 E4:1/4 F4:1/2 G4:1/4 A4:1/2 G4:1/4 C4:3/4 C4:1/2",
+      "left": "{ts=3/4} {up=1/4} _:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/2 _:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 B2:1/4 F3+G3:1/4 F3+G3:1/4 C3:1/4 E3+G3:1/4 E3+G3:1/4 C3:1/2",
       "chords": "C C G7/B G7/B G7/B G7/B C C C C G7/B G7/B G7/B G7/B C C C C G7/B G7/B G7/B G7/B C C C C G7/B G7/B G7/B G7/B C C"
     },
     {
@@ -2001,7 +1990,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=120} {ts=3/4} C4:1/4@1 E4:1/4@3 G4:1/4@5 G4:1/4@5 _:1/4 G5:1/4@5 G5:1/4@5 _:1/4 E5:1/4@3 E5:1/4@3 _:1/4 C4:1/4@1 C4:1/4@1 E4:1/4@3 G4:1/4@5 G4:1/4@5 _:1/4 G5:1/4@5 G5:1/4@5 _:1/4 F5:1/4@4 F5:1/4@4 _:1/4 B3:1/4@1 B3:1/4@1 D4:1/4@2 A4:1/4@5 A4:1/4@5 _:1/4 A5:1/4@5 A5:1/4@5 _:1/4 F5:1/4@3 F5:1/4@3 _:1/4 B3:1/4@1 B3:1/4@1 D4:1/4@2 A4:1/4@5 A4:1/4@5 _:1/4 A5:1/4@5 A5:1/4@5 _:1/4 E5:1/4@2 E5:1/4@2 _:1/4 _:1/4",
+      "right": "{bpm=120} {ts=3/4} C4:1/4 E4:1/4 G4:1/4 G4:1/4 _:1/4 G5:1/4 G5:1/4 _:1/4 E5:1/4 E5:1/4 _:1/4 C4:1/4 C4:1/4 E4:1/4 G4:1/4 G4:1/4 _:1/4 G5:1/4 G5:1/4 _:1/4 F5:1/4 F5:1/4 _:1/4 B3:1/4 B3:1/4 D4:1/4 A4:1/4 A4:1/4 _:1/4 A5:1/4 A5:1/4 _:1/4 F5:1/4 F5:1/4 _:1/4 B3:1/4 B3:1/4 D4:1/4 A4:1/4 A4:1/4 _:1/4 A5:1/4 A5:1/4 _:1/4 E5:1/4 E5:1/4 _:1/4 _:1/4",
       "left": null
     },
     {
@@ -2012,18 +2001,18 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=72} {ts=2/4} A4:1/8@2 Bb4:1/8 A4:1/8 G4:1/8@1 F#4:1/4@3 F#4:1/4 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/4@1 D4:1/4 A4:1/8@2 Bb4:1/8 A4:1/8 G4:1/8@1 F#4:1/4@3 F#4:1/4 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/4@1 D4:1/4 D4:1/4@1 D4:1/8 Eb4:1/8@2 D4:1/4@1 F#4:1/4@3 G4:1/4@4 A4:1/4 G4:1/4@4 F#4:1/4 D4:1/4@1 D4:1/8 Eb4:1/8@2 D4:1/4@1 F#4:1/8@3 G4:1/8 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/2@1 A4:1/8@2 Bb4:1/8 A4:1/8 G4:1/8@1 F#4:1/4@3 F#4:1/4 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/4@1 D4:1/4 A4:1/8@2 Bb4:1/8 A4:1/8 G4:1/8@1 F#4:1/4@3 F#4:1/4 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/4@1 D4:1/4 D4:1/4@1 D4:1/8 Eb4:1/8@2 D4:1/4@1 F#4:1/4@3 G4:1/4@4 A4:1/4 G4:1/4@4 F#4:1/4 D4:1/4@1 D4:1/8 Eb4:1/8@2 D4:1/4@1 F#4:1/8@3 G4:1/8 A4:1/8@5 G4:1/8 F#4:1/8@3 Eb4:1/8 D4:1/2@1",
-      "left": "{ts=2/4} D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/2@5 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4@5 A3:1/4@1 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/2@5"
+      "right": "{bpm=72} {ts=2/4} A4:1/8 Bb4:1/8 A4:1/8 G4:1/8 F#4:1/4 F#4:1/4 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/4 D4:1/4 A4:1/8 Bb4:1/8 A4:1/8 G4:1/8 F#4:1/4 F#4:1/4 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/4 D4:1/4 D4:1/4 D4:1/8 Eb4:1/8 D4:1/4 F#4:1/4 G4:1/4 A4:1/4 G4:1/4 F#4:1/4 D4:1/4 D4:1/8 Eb4:1/8 D4:1/4 F#4:1/8 G4:1/8 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/2 A4:1/8 Bb4:1/8 A4:1/8 G4:1/8 F#4:1/4 F#4:1/4 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/4 D4:1/4 A4:1/8 Bb4:1/8 A4:1/8 G4:1/8 F#4:1/4 F#4:1/4 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/4 D4:1/4 D4:1/4 D4:1/8 Eb4:1/8 D4:1/4 F#4:1/4 G4:1/4 A4:1/4 G4:1/4 F#4:1/4 D4:1/4 D4:1/8 Eb4:1/8 D4:1/4 F#4:1/8 G4:1/8 A4:1/8 G4:1/8 F#4:1/8 Eb4:1/8 D4:1/2",
+      "left": "{ts=2/4} D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/2 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/8 A3:1/8 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/4 A3:1/4 D3:1/2"
     },
     {
       "id": "pa_down_by_station",
       "title": "Down by the Station",
-      "subtitle": "Canción infantil tradicional · fácil",
+      "subtitle": "Canción infantil tradicional · posición de Fa (pulgar en Fa); al final de dos frases baja al Do grave",
       "language": "inst",
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=100} F4:1/4@3 F4:1/8 G4:1/8 A4:1/4 A4:1/4 G4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/4 C4:1/4 A4:1/8@3 A4:1/8 A4:1/8 Bb4:1/8 C5:1/8 C5:1/8 C5:1/8 C5:1/8 Bb4:1/4 Bb4:1/8 C5:1/8 A4:1/2 F4:1/8@3 F4:1/8 F4:1/8 G4:1/8 A4:1/4 A4:1/4 G4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/4 C4:1/4 F4:1/4@2 F4:1/4 C5:1/4@5 C5:1/4 G4:1/4@2 A4:1/4 F4:1/2",
+      "right": "{bpm=100} F4:1/4@1 F4:1/8@1 G4:1/8@2 A4:1/4@3 A4:1/4@3 G4:1/8@2 F4:1/8@1 G4:1/8@2 A4:1/8@3 F4:1/4@1 C4:1/4@1 A4:1/8@3 A4:1/8@3 A4:1/8@3 Bb4:1/8@4 C5:1/8@5 C5:1/8@5 C5:1/8@5 C5:1/8@5 Bb4:1/4@4 Bb4:1/8@4 C5:1/8@5 A4:1/2@3 F4:1/8@1 F4:1/8@1 F4:1/8@1 G4:1/8@2 A4:1/4@3 A4:1/4@3 G4:1/8@2 F4:1/8@1 G4:1/8@2 A4:1/8@3 F4:1/4@1 C4:1/4@1 F4:1/4@1 F4:1/4@1 C5:1/4@5 C5:1/4@5 G4:1/4@2 A4:1/4@3 F4:1/2@1",
       "left": "F3+A3+C4:1 C3+E3+G3:1/2 F3+A3:1/2 F3+A3+C4:1 C3+E3+G3:1/2 F3+A3+C4:1/2 F3+A3+C4:1 C3+E3+G3:1/2 F3+A3:1/2 F3+A3+C4:1 C3+E3+G3:1/2 F3+A3+C4:1/2"
     },
     {
@@ -2045,8 +2034,8 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=84} E5:1/2@5 C5:1/2@3 G4:1/4@1 C5:3/4 E5:1/2 C5:1/2 D5:1/4 D5:3/4 E5:1/2@5 C5:1/2@3 F5:1/4@5 F5:1/2 F5:1/4 E5:1/4 C5:1/4 D5:1/4 B4:1/4 C5:1",
-      "left": "C3:1@5 E3:1@3 G3:1@1 G2:1/2@5 A2:1/4 B2:1/4 C3:1/2@5 D3:1/4@1 E3:1/4@3 F3:1/2@2 A3:1/4@1 Ab3:1/4@2 G3:1/2@1 G2:1/2@5 C3:1"
+      "right": "{bpm=84} E5:1/2 C5:1/2 G4:1/4 C5:3/4 E5:1/2 C5:1/2 D5:1/4 D5:3/4 E5:1/2 C5:1/2 F5:1/4 F5:1/2 F5:1/4 E5:1/4 C5:1/4 D5:1/4 B4:1/4 C5:1",
+      "left": "C3:1 E3:1 G3:1 G2:1/2 A2:1/4 B2:1/4 C3:1/2 D3:1/4 E3:1/4 F3:1/2 A3:1/4 Ab3:1/4 G3:1/2 G2:1/2 C3:1"
     },
     {
       "id": "pa_greensleeves",
@@ -2067,7 +2056,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=100} {ts=6/8} {up=1/8} G4:1/8@2 C5:1/4@5 C5:1/8 B4:1/4 B4:1/8 A4:1/4 A4:1/8 G4:3/8 G4:1/8@2 A4:1/8 G4:1/8@2 F4:1/8@1 E4:1/8 D4:1/8@3 C4:1/8 _:1/8 _:1/8 _:1/4",
+      "right": "{bpm=100} {ts=6/8} {up=1/8} G4:1/8 C5:1/4 C5:1/8 B4:1/4 B4:1/8 A4:1/4 A4:1/8 G4:3/8 G4:1/8 A4:1/8 G4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/8 _:1/8 _:1/8 _:1/4",
       "left": null
     },
     {
@@ -2078,7 +2067,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=120} E4:1/4@3 E4:1/4 E4:1/4 E4:1/4 D4:1/4 D4:1/4 D4:1/2 C4:1/4 C4:1/4 C4:1/4 C4:1/4 E4:1 _:1 _:1 D4:1/4 C4:1/4 D4:1/4 E4:1/4 D4:1",
+      "right": "{bpm=120} E4:1/4 E4:1/4 E4:1/4 E4:1/4 D4:1/4 D4:1/4 D4:1/2 C4:1/4 C4:1/4 C4:1/4 C4:1/4 E4:1 _:1 _:1 D4:1/4 C4:1/4 D4:1/4 E4:1/4 D4:1",
       "left": null
     },
     {
@@ -2089,7 +2078,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=96} {ts=2/4} C5:1/4@5 B4:3/16@4 A4:1/16@3 G4:3/8@2 F4:1/8@1 E4:1/4@3 D4:1/4@2 C4:3/8@1 G4:1/8@2 A4:3/8@3 A4:1/8@3 B4:3/8@4 B4:1/8@4 C5:1/2@5",
+      "right": "{bpm=96} {ts=2/4} C5:1/4 B4:3/16 A4:1/16 G4:3/8 F4:1/8 E4:1/4 D4:1/4 C4:3/8 G4:1/8 A4:3/8 A4:1/8 B4:3/8 B4:1/8 C5:1/2",
       "left": null
     },
     {
@@ -2112,8 +2101,8 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=108} {up=1/2} F4:1/4@1 A4:1/4@2 C5:3/8@4 C5:1/8 C5:1/2 _:1/2 D5:1/4@5 D5:1/4 C5:1@4 _:1/2 F4:1/4@1 A4:1/4@2 C5:3/8 C5:1/8 C5:1/2 _:1/2 Bb4:1/4@4 A4:1/4 G4:1 _:1/2 F4:1/4 A4:1/4 C5:3/8 C5:1/8 C5:1/2 _:1/2 D5:1/4 D5:1/4 C5:1 _:1/2 Bb4:1/2@3 A4:1/2@2 F4:1/2@1 _:1/2 G4:1/4@2 G4:1/4 F4:1@1 F4:1/2",
-      "left": "{up=1/2} _:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/4 Bb3:1/4@2 D4:1/2@1 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/2 _:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 E3:1/4 Bb3:1/4 C4:1/4 Bb3:1/4 E3:1/2 _:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/2 _:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 E3:1/4 Bb3:1/4 C4:1/2 F3:1/4@5 A3:1/4@3 C4:1/4@1 A3:1/4 F3:1/2",
+      "right": "{bpm=108} {up=1/2} F4:1/4 A4:1/4 C5:3/8 C5:1/8 C5:1/2 _:1/2 D5:1/4 D5:1/4 C5:1 _:1/2 F4:1/4 A4:1/4 C5:3/8 C5:1/8 C5:1/2 _:1/2 Bb4:1/4 A4:1/4 G4:1 _:1/2 F4:1/4 A4:1/4 C5:3/8 C5:1/8 C5:1/2 _:1/2 D5:1/4 D5:1/4 C5:1 _:1/2 Bb4:1/2 A4:1/2 F4:1/2 _:1/2 G4:1/4 G4:1/4 F4:1 F4:1/2",
+      "left": "{up=1/2} _:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/2 _:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 E3:1/4 Bb3:1/4 C4:1/4 Bb3:1/4 E3:1/2 _:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/4 Bb3:1/4 D4:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/2 _:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 E3:1/4 Bb3:1/4 C4:1/2 F3:1/4 A3:1/4 C4:1/4 A3:1/4 F3:1/2",
       "chords": "F Bb/F F F F Bb/F C7/E C7/E F Bb/F F F F C7/E F F"
     },
     {
@@ -2124,7 +2113,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=50} E4:3/8@3 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 G4:3/8 E4:1/8 C4:1 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 D4:3/8 C4:1/8 C4:1 A4:3/8 C5:1/8 C5:1/2 B4:1/4 G4:1/4 A4:1/2 A4:1/4 C5:1/4 B4:1/4 G4:1/4 A4:3/4 _:1/4 A4:3/8 C5:1/8 C5:1/2 B4:1/4 G4:1/4 A4:1/2 A4:1/4 C5:1/4 B4:1/4 G4:1/4 A4:3/4 _:1/4 E4:3/8@3 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 G4:3/8 E4:1/8 C4:1 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 D4:3/8 C4:1/8 C4:1",
+      "right": "{bpm=50} E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 G4:3/8 E4:1/8 C4:1 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 D4:3/8 C4:1/8 C4:1 A4:3/8 C5:1/8 C5:1/2 B4:1/4 G4:1/4 A4:1/2 A4:1/4 C5:1/4 B4:1/4 G4:1/4 A4:3/4 _:1/4 A4:3/8 C5:1/8 C5:1/2 B4:1/4 G4:1/4 A4:1/2 A4:1/4 C5:1/4 B4:1/4 G4:1/4 A4:3/4 _:1/4 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 G4:3/8 E4:1/8 C4:1 E4:3/8 G4:1/8 G4:1/2 E4:3/8 D4:1/8 C4:1/2 D4:3/8 E4:1/8 D4:3/8 C4:1/8 C4:1",
       "left": "C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 G3:1/4 G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 G3:1/4 G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/2 F3:1/4 C3:1/4 F3:1/2 G3:1/2 F3:1/2 F3:1/2 G3:1/2 F3:1/2 F3:1/4 _:1/4 F3:1/4 C3:1/4 F3:1/2 G3:1/2 F3:1/2 F3:1/2 G3:1/2 F3:1/2 F3:1/4 _:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 G3:1/4 G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 G3:1/4 G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 F3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/4 C3+E3+G3:1/2"
     },
     {
@@ -2135,7 +2124,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=90} {ts=6/8} C4:1/8@1 G4:1/8@5 G4:1/8 G4:1/8 F4:1/16@4 E4:1/16@3 D4:1/16@2 C4:1/16@1 C4:1/8@1 A4:1/8@5 A4:1/8 A4:1/8 _:1/8 _:1/8 C4:1/8@1 G4:1/8@5 G4:1/8 G4:1/8 F4:1/16@4 E4:1/16@3 D4:1/16@2 C4:1/16@1 D4:1/8@2 D4:1/8@2 E4:1/8@3 D4:1/8@2 _:1/8 _:1/8 C4:1/8@1 G4:1/8@5 G4:1/8 G4:1/8 F4:1/16@4 E4:1/16@3 D4:1/16@2 C4:1/16@1 C4:1/8@1 A4:1/8@5 A4:1/8 A4:1/8 _:1/8 _:1/8 C4:1/8@1 G4:1/8@5 G4:1/8 G4:1/8 F4:1/16@4 E4:1/16@3 D4:1/16@2 C4:1/16@1 F4:1/8@4 E4:1/8@3 D4:1/8@2 C4:1/8@1 _:1/8 _:1/8",
+      "right": "{bpm=90} {ts=6/8} C4:1/8 G4:1/8 G4:1/8 G4:1/8 F4:1/16 E4:1/16 D4:1/16 C4:1/16 C4:1/8 A4:1/8 A4:1/8 A4:1/8 _:1/8 _:1/8 C4:1/8 G4:1/8 G4:1/8 G4:1/8 F4:1/16 E4:1/16 D4:1/16 C4:1/16 D4:1/8 D4:1/8 E4:1/8 D4:1/8 _:1/8 _:1/8 C4:1/8 G4:1/8 G4:1/8 G4:1/8 F4:1/16 E4:1/16 D4:1/16 C4:1/16 C4:1/8 A4:1/8 A4:1/8 A4:1/8 _:1/8 _:1/8 C4:1/8 G4:1/8 G4:1/8 G4:1/8 F4:1/16 E4:1/16 D4:1/16 C4:1/16 F4:1/8 E4:1/8 D4:1/8 C4:1/8 _:1/8 _:1/8",
       "left": null
     },
     {
@@ -2146,7 +2135,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=100} {ts=3/4} G4:1/4@1 G4:1/4 G4:1/4 G4:1/2 G4:1/4 A4:1/2@2 A4:1/4 A4:1/2 A4:1/4 B4:1/4@3 C5:1/4@4 D5:1/4@5 D5:1/4 C5:1/4 B4:1/4 B4:3/4 A4:3/4@2 D5:1/4@5 B4:1/4@3 B4:1/4 D5:1/2 B4:1/4 C5:1/4@4 A4:1/4@2 A4:1/4 A4:1/2 A4:1/4 B4:1/4@3 C5:1/4 B4:1/4 A4:1/4 G4:1/4 A4:1/4 G4:3/4 G4:3/4",
+      "right": "{bpm=100} {ts=3/4} G4:1/4 G4:1/4 G4:1/4 G4:1/2 G4:1/4 A4:1/2 A4:1/4 A4:1/2 A4:1/4 B4:1/4 C5:1/4 D5:1/4 D5:1/4 C5:1/4 B4:1/4 B4:3/4 A4:3/4 D5:1/4 B4:1/4 B4:1/4 D5:1/2 B4:1/4 C5:1/4 A4:1/4 A4:1/4 A4:1/2 A4:1/4 B4:1/4 C5:1/4 B4:1/4 A4:1/4 G4:1/4 A4:1/4 G4:3/4 G4:3/4",
       "left": null
     },
     {
@@ -2157,7 +2146,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=100} {up=1/2} C4:1/4@1 E4:1/4@2 G4:3/8@4 E4:1/8@2 G4:1/4@4 A4:1/4 G4:1/2@4 E4:1/4@2 G4:1/4@4 A4:1@5 G4:1/2 E4:1/4 G4:1/4 G4:3/8@5 E4:1/8@3 F4:1/4 E4:1/4 D4:1/2@2 C4:1/4@1 D4:1/4 E4:1/2@3 D4:1/2 C4:1/2@1",
+      "right": "{bpm=100} {up=1/2} C4:1/4 E4:1/4 G4:3/8 E4:1/8 G4:1/4 A4:1/4 G4:1/2 E4:1/4 G4:1/4 A4:1 G4:1/2 E4:1/4 G4:1/4 G4:3/8 E4:1/8 F4:1/4 E4:1/4 D4:1/2 C4:1/4 D4:1/4 E4:1/2 D4:1/2 C4:1/2",
       "left": null
     },
     {
@@ -2202,7 +2191,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=110} {ts=3/4} G4:1/4@5 E4:1/4@3 G4:1/4@5 E4:1/4@3 C4:1/4@1 D4:1/8@2 E4:1/8@3 F4:1/4@4 D4:1/4@2 G4:1/4@5 E4:1/4@3 C4:1/2@1 G4:1/4@5 E4:1/4@3 G4:1/4@5 E4:1/4@3 C4:1/4@1 D4:1/8@2 E4:1/8@3 F4:1/4@4 D4:1/4@2 G4:1/4@5 C4:1/2@1 _:1/4 D5:1/4@5 B4:1/4@3 D5:1/4@5 B4:1/4@3 G4:1/4@1 A4:1/8@2 B4:1/8@3 C5:1/4@4 A4:1/4@2 D5:1/4@5 B4:1/4 G4:1/2 D5:1/4@5 B4:1/4@3 D5:1/4@5 G4:1/2@1 A4:1/8@2 B4:1/8@3 C5:1/4@4 A4:1/4@2 D5:1/4@5 G4:1/2@1 _:1/4 G4:1/4@5 E4:1/4@3 G4:1/4@5 E4:1/4@3 C4:1/4@1 D4:1/8@2 E4:1/8@3 F4:1/4@4 D4:1/4@2 G4:1/4@5 E4:1/4@3 C4:1/2@1 G4:1/4@5 E4:1/4@3 G4:1/4@5 E4:1/4@3 C4:1/4@1 D4:1/8@2 E4:1/8@3 F4:1/4@4 D4:1/4@2 G4:1/4@5 C4:1/2@1 _:1/4",
+      "right": "{bpm=110} {ts=3/4} G4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/4 D4:1/8 E4:1/8 F4:1/4 D4:1/4 G4:1/4 E4:1/4 C4:1/2 G4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/4 D4:1/8 E4:1/8 F4:1/4 D4:1/4 G4:1/4 C4:1/2 _:1/4 D5:1/4 B4:1/4 D5:1/4 B4:1/4 G4:1/4 A4:1/8 B4:1/8 C5:1/4 A4:1/4 D5:1/4 B4:1/4 G4:1/2 D5:1/4 B4:1/4 D5:1/4 G4:1/2 A4:1/8 B4:1/8 C5:1/4 A4:1/4 D5:1/4 G4:1/2 _:1/4 G4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/4 D4:1/8 E4:1/8 F4:1/4 D4:1/4 G4:1/4 E4:1/4 C4:1/2 G4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/4 D4:1/8 E4:1/8 F4:1/4 D4:1/4 G4:1/4 C4:1/2 _:1/4",
       "left": null
     },
     {
@@ -2213,7 +2202,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=66} {up=1/4} D4:1/8@1 G4:1/8 B4:1/4 B4:1/8 B4:1/8 B4:1/4 A4:1/8 B4:1/8 A4:1/8 G4:3/8 G4:1/4 D4:1/8 G4:1/8 B4:1/4 G4:1/8 B4:1/8 D5:1/4 C5:1/8 B4:1/8 A4:3/4 D5:1/8 C5:1/8 B4:1/4 B4:1/8 A4:1/8 G4:1/4 A4:1/8 B4:1/8 D5:1/8 C5:3/8 C5:1/4 E4:1/4 D4:1/4 F#4:1/8 G4:1/8 A4:1/4 B4:1/8 A4:1/8 G4:1",
+      "right": "{bpm=66} {up=1/4} D4:1/8 G4:1/8 B4:1/4 B4:1/8 B4:1/8 B4:1/4 A4:1/8 B4:1/8 A4:1/8 G4:3/8 G4:1/4 D4:1/8 G4:1/8 B4:1/4 G4:1/8 B4:1/8 D5:1/4 C5:1/8 B4:1/8 A4:3/4 D5:1/8 C5:1/8 B4:1/4 B4:1/8 A4:1/8 G4:1/4 A4:1/8 B4:1/8 D5:1/8 C5:3/8 C5:1/4 E4:1/4 D4:1/4 F#4:1/8 G4:1/8 A4:1/4 B4:1/8 A4:1/8 G4:1",
       "left": null
     },
     {
@@ -2224,8 +2213,8 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=88} {ts=2/4} D4:1/8@1 E4:1/8 F4:1/8 G4:1/8 A4:1/8@5 F4:1/8@3 A4:1/4@5 G#4:1/8@4 E4:1/8@2 G#4:1/4@4 G4:1/8@4 Eb4:1/8@2 G4:1/4@4 D4:1/8@1 E4:1/8 F4:1/8 G4:1/8 A4:1/8@5 F4:1/8@1 A4:1/8@2 D5:1/8@5 C5:1/8@4 A4:1/8@2 F4:1/8@1 A4:1/8@2 C5:1/2@4 D4:1/8@1 E4:1/8 F4:1/8 G4:1/8 A4:1/8@5 F4:1/8@3 A4:1/4@5 G#4:1/8@4 E4:1/8@2 G#4:1/4@4 G4:1/8@4 Eb4:1/8@2 G4:1/4@4 D4:1/8@1 E4:1/8 F4:1/8 G4:1/8 A4:1/8@5 F4:1/8@1 A4:1/8@2 D5:1/8@5 C#5:1/8@4 B4:1/8 C#5:1/4 D5:1/2@5",
-      "left": "{ts=2/4} D3:1/2@5 F3:1/2@3 E3:1/2@4 G3:1/2@2 D3:1/2@5 F3:1/2@3 A3:1/2@1 F3:1/2@3 D3:1/2@5 F3:1/2@3 E3:1/2@4 G3:1/2@2 D3:1/2@5 F3:1/2@3 E3:1/2@4 D3:1/2@5"
+      "right": "{bpm=88} {ts=2/4} D4:1/8 E4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/8 A4:1/4 G#4:1/8 E4:1/8 G#4:1/4 G4:1/8 Eb4:1/8 G4:1/4 D4:1/8 E4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/8 A4:1/8 D5:1/8 C5:1/8 A4:1/8 F4:1/8 A4:1/8 C5:1/2 D4:1/8 E4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/8 A4:1/4 G#4:1/8 E4:1/8 G#4:1/4 G4:1/8 Eb4:1/8 G4:1/4 D4:1/8 E4:1/8 F4:1/8 G4:1/8 A4:1/8 F4:1/8 A4:1/8 D5:1/8 C#5:1/8 B4:1/8 C#5:1/4 D5:1/2",
+      "left": "{ts=2/4} D3:1/2 F3:1/2 E3:1/2 G3:1/2 D3:1/2 F3:1/2 A3:1/2 F3:1/2 D3:1/2 F3:1/2 E3:1/2 G3:1/2 D3:1/2 F3:1/2 E3:1/2 D3:1/2"
     },
     {
       "id": "pa_rising_sun",
@@ -2235,7 +2224,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=84} {ts=3/4} {up=1/4} E4:1/4@1 E4:1/2 F#4:1/4@2 G4:1/2@3 B4:1/4@5 A4:1/2@4 E4:1/4@1 E4:1/2 E5:1/4@5 E5:1/2 E5:1/4 D5:1/2@4 B4:1/4 B4:3/4 B4:1/2 E5:1/4@5 E5:1/2 E5:1/4 D5:1/4@4 D5:1/4 B4:1/4@3 A4:1/8@2 E4:1/8@1 E4:1/4 E4:1/4 G4:1/2@3 A4:1/4@4 B4:1/2@5 G4:1/4@3 E4:1/4@2 D4:1/4@1 F#4:1/4@3 E4:3/4@2 E4:1/4 _:1/4 _:1/4",
+      "right": "{bpm=84} {ts=3/4} {up=1/4} E4:1/4 E4:1/2 F#4:1/4 G4:1/2 B4:1/4 A4:1/2 E4:1/4 E4:1/2 E5:1/4 E5:1/2 E5:1/4 D5:1/2 B4:1/4 B4:3/4 B4:1/2 E5:1/4 E5:1/2 E5:1/4 D5:1/4 D5:1/4 B4:1/4 A4:1/8 E4:1/8 E4:1/4 E4:1/4 G4:1/2 A4:1/4 B4:1/2 G4:1/4 E4:1/4 D4:1/4 F#4:1/4 E4:3/4 E4:1/4 _:1/4 _:1/4",
       "left": null
     },
     {
@@ -2246,7 +2235,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=100} {up=3/4} C4:1/4@1 E4:1/4@3 F4:1/4@4 G4:1@5 _:1/4 C4:1/4@1 E4:1/4@3 F4:1/4@4 G4:1@5 _:1/4 C4:1/4@1 E4:1/4@3 F4:1/4@4 G4:1/2@5 E4:1/2@3 C4:1/2@1 E4:1/2@3 D4:1@2 _:1/4 E4:1/4@3 E4:1/4@3 D4:1/4@2 C4:3/4@1 C4:1/4@1 E4:1/2@3 G4:1/4@5 G4:1/4@5 G4:1/4@5 F4:3/4@4 F4:1/4 _:1/4 E4:1/4@3 F4:1/4@4 G4:1/2@5 E4:1/2@3 C4:1/2@1 D4:1/2@2 C4:1@1",
+      "right": "{bpm=100} {up=3/4} C4:1/4 E4:1/4 F4:1/4 G4:1 _:1/4 C4:1/4 E4:1/4 F4:1/4 G4:1 _:1/4 C4:1/4 E4:1/4 F4:1/4 G4:1/2 E4:1/2 C4:1/2 E4:1/2 D4:1 _:1/4 E4:1/4 E4:1/4 D4:1/4 C4:3/4 C4:1/4 E4:1/2 G4:1/4 G4:1/4 G4:1/4 F4:3/4 F4:1/4 _:1/4 E4:1/4 F4:1/4 G4:1/2 E4:1/2 C4:1/2 D4:1/2 C4:1",
       "left": null
     },
     {
@@ -2257,7 +2246,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=90} {ts=3/4} D4:1/2@1 D4:1/4 A4:1/4 A4:1/4 A4:1/4 E4:3/8 F4:1/8 E4:1/4 D4:3/4 D4:3/4 A4:1/2 C5:1/4 D5:1/2 C5:1/4 A4:1/4 B4:1/4 G4:1/4 A4:3/4 A4:1/2 D5:1/4 D5:1/2 D5:1/4 C5:1/2 A4:1/4 A4:1/4 G4:1/4 F4:1/4 E4:3/4 E4:3/4 D4:1/2 A4:1/4 G4:1/2 F4:1/4 E4:1/4 D4:1/4 C4:1/4 D4:3/4 D4:3/4",
+      "right": "{bpm=90} {ts=3/4} D4:1/2 D4:1/4 A4:1/4 A4:1/4 A4:1/4 E4:3/8 F4:1/8 E4:1/4 D4:3/4 D4:3/4 A4:1/2 C5:1/4 D5:1/2 C5:1/4 A4:1/4 B4:1/4 G4:1/4 A4:3/4 A4:1/2 D5:1/4 D5:1/2 D5:1/4 C5:1/2 A4:1/4 A4:1/4 G4:1/4 F4:1/4 E4:3/4 E4:3/4 D4:1/2 A4:1/4 G4:1/2 F4:1/4 E4:1/4 D4:1/4 C4:1/4 D4:3/4 D4:3/4",
       "left": null,
       "chords": "Dm Dm C Dm Dm F Dm G Dm Dm Dm F F C C Dm C C Dm Dm"
     },
@@ -2269,7 +2258,7 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=66} {up=1/4} D4:1/4@1 G4:1/8 G4:1/8 G4:1/4 G4:1/8 A4:1/8 B4:1/8 C5:1/8 E5:1/4 D5:1/2 G5:1/8 F#5:1/8 E5:1/2 E5:1/8 D5:1/8 E5:1/8 D5:1/8 B4:1/4 D5:1/2 D5:1/4 E5:1/8 E5:1/8 E5:1/4 E5:1/8 B4:1/8 D5:1/8 B4:1/8 A4:1/4 G4:1/2 A4:1/4 B4:1/2 B4:1/8 G4:1/8 B4:1/8 E5:1/8 D5:3/4 G4:1/8 A4:1/8 B4:1/2 B4:1/8 G4:1/8 A4:1/4 G4:3/4",
+      "right": "{bpm=66} {up=1/4} D4:1/4 G4:1/8 G4:1/8 G4:1/4 G4:1/8 A4:1/8 B4:1/8 C5:1/8 E5:1/4 D5:1/2 G5:1/8 F#5:1/8 E5:1/2 E5:1/8 D5:1/8 E5:1/8 D5:1/8 B4:1/4 D5:1/2 D5:1/4 E5:1/8 E5:1/8 E5:1/4 E5:1/8 B4:1/8 D5:1/8 B4:1/8 A4:1/4 G4:1/2 A4:1/4 B4:1/2 B4:1/8 G4:1/8 B4:1/8 E5:1/8 D5:3/4 G4:1/8 A4:1/8 B4:1/2 B4:1/8 G4:1/8 A4:1/4 G4:3/4",
       "left": "{up=1/4} _:1/4 B3:1/8 B3:1/8 B3:1/4 B3:1/8 F#3:1/8 G3:1/8 A3:1/8 C4:1/4 B3:1/2 E4:1/8 D4:1/8 C4:1/2 C4:1/8 B3:1/8 C4:1/8 B3:1/8 G3:1/4 B3:1/2 B3:1/4 C4:1/8 C4:1/8 C4:1/4 C4:1/8 G3:1/8 B3:1/8 G3:1/8 F#3:1/4 E3:1/2 F#3:1/4 G3:1/2 G3:1/8 E3:1/8 G3:1/8 C4:1/8 B3:3/4 E3:1/8 F#3:1/8 G3:1/2 G3:1/8 B3:1/8 C4:1/4 G3+B3:3/4"
     },
     {
@@ -2286,12 +2275,12 @@
     {
       "id": "pa_skip_to_my_lou",
       "title": "Skip to My Lou",
-      "subtitle": "Canción popular tradicional (EE. UU.) · fácil",
+      "subtitle": "Canción popular tradicional (EE. UU.) · posición de Do; el pulgar se estira hasta el Si",
       "language": "inst",
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=110} E4:1/4@3 _:1/4 C4:1/4@1 _:1/4 E4:1/4@3 E4:1/8 E4:1/8 G4:1/4@5 _:1/4 D4:1/4@2 _:1/4 B3:1/4@1 _:1/4 D4:1/4@2 D4:1/8 D4:1/8 F4:1/4@4 _:1/4 E4:1/4@3 _:1/4 C4:1/4@1 _:1/4 E4:1/4@3 E4:1/8 E4:1/8 G4:1/4@5 _:1/4 D4:1/4@2 E4:1/8@3 F4:1/8@4 E4:1/4@3 D4:1/4@2 C4:1/2@1 C4:1/2",
+      "right": "{bpm=110} E4:1/4@3 _:1/4 C4:1/4@1 _:1/4 E4:1/4@3 E4:1/8@3 E4:1/8@3 G4:1/4@5 _:1/4 D4:1/4@2 _:1/4 B3:1/4@1 _:1/4 D4:1/4@2 D4:1/8@2 D4:1/8@2 F4:1/4@4 _:1/4 E4:1/4@3 _:1/4 C4:1/4@1 _:1/4 E4:1/4@3 E4:1/8@3 E4:1/8@3 G4:1/4@5 _:1/4 D4:1/4@2 E4:1/8@3 F4:1/8@4 E4:1/4@3 D4:1/4@2 C4:1/2@1 C4:1/2@1",
       "left": null
     },
     {
@@ -2335,8 +2324,8 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=116} G4:1/4@4 E4:1/4@2 G4:1/2@4 G4:1/4 E4:1/4@2 G4:1/2@4 A4:1/4@5 G4:1/4 F4:1/4 E4:1/4 D4:1/4@1 E4:1/4 F4:1/4@3 E4:1/8@2 F4:1/8 G4:1/4@4 C4:1/4@1 C4:1/4 C4:1/4 C4:1/8@1 D4:1/8 E4:1/8 F4:1/8 G4:1/2@5 G4:1/4 D4:1/4@2 D4:1/4 F4:1/4@4 E4:1/4@3 D4:1/4 C4:1/2@1 G4:1/4@4 E4:1/4@2 G4:1/2@4 G4:1/4 E4:1/4@2 G4:1/2@4 A4:1/4@5 G4:1/4 F4:1/4 E4:1/4 D4:1/4@1 E4:1/4 F4:1/4@3 E4:1/8@2 F4:1/8 G4:1/4@4 C4:1/4@1 C4:1/4 C4:1/4 C4:1/8@1 D4:1/8 E4:1/8 F4:1/8 G4:1/2@5 G4:1/4 D4:1/4@2 D4:1/4 F4:1/4@4 E4:1/4@3 D4:1/4 C4:1/2@1",
-      "left": "C3:1@5 E3:1@3 F3:1@2 G3:1@1 C3:1@5 E3:1@3 G3:1@1 G3:1/2 E3:1/2@3 C3:1@5 E3:1@3 F3:1@2 G3:1@1 C3:1@5 E3:1@3 G3:1@1 G3:1/2 C3:1/2@5"
+      "right": "{bpm=116} G4:1/4 E4:1/4 G4:1/2 G4:1/4 E4:1/4 G4:1/2 A4:1/4 G4:1/4 F4:1/4 E4:1/4 D4:1/4 E4:1/4 F4:1/4 E4:1/8 F4:1/8 G4:1/4 C4:1/4 C4:1/4 C4:1/4 C4:1/8 D4:1/8 E4:1/8 F4:1/8 G4:1/2 G4:1/4 D4:1/4 D4:1/4 F4:1/4 E4:1/4 D4:1/4 C4:1/2 G4:1/4 E4:1/4 G4:1/2 G4:1/4 E4:1/4 G4:1/2 A4:1/4 G4:1/4 F4:1/4 E4:1/4 D4:1/4 E4:1/4 F4:1/4 E4:1/8 F4:1/8 G4:1/4 C4:1/4 C4:1/4 C4:1/4 C4:1/8 D4:1/8 E4:1/8 F4:1/8 G4:1/2 G4:1/4 D4:1/4 D4:1/4 F4:1/4 E4:1/4 D4:1/4 C4:1/2",
+      "left": "C3:1 E3:1 F3:1 G3:1 C3:1 E3:1 G3:1 G3:1/2 E3:1/2 C3:1 E3:1 F3:1 G3:1 C3:1 E3:1 G3:1 G3:1/2 C3:1/2"
     },
     {
       "id": "pa_tres_gatitos",
@@ -2346,8 +2335,8 @@
       "section": "canciones",
       "group": "Para aprender",
       "requires": "l05_cinco_notas",
-      "right": "{bpm=120} C4:1/4@1 C4:1/4@1 _:1/2 E4:1/4@3 E4:1/4@3 C4:1/4@1 C4:1/4@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1 C4:1/4@1 C4:1/4@1 _:1/2 E4:1/4@3 E4:1/4@3 C4:1/4@1 C4:1/4@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1 C4:1/4@1 C4:1/4@1 _:1/2 E4:1/4@3 E4:1/4@3 C4:1/4@1 C4:1/4@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1 E4:1/2@3 C4:1/2@1 E4:1/2@3 C4:1/2@1 D4:1/4@2 D4:1/4@2 _:1/2 C4:1@1",
-      "left": "_:1/2 G3:1/4@3 G3:1/4@3 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1 _:1/2 G3:1/2@3 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1 _:1/2 G3:1/4@3 G3:1/4@3 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1 _:1 _:1 _:1/2 B3:1/4@1 B3:1/4@1 _:1"
+      "right": "{bpm=120} C4:1/4 C4:1/4 _:1/2 E4:1/4 E4:1/4 C4:1/4 C4:1/4 D4:1/4 D4:1/4 _:1/2 C4:1 C4:1/4 C4:1/4 _:1/2 E4:1/4 E4:1/4 C4:1/4 C4:1/4 D4:1/4 D4:1/4 _:1/2 C4:1 C4:1/4 C4:1/4 _:1/2 E4:1/4 E4:1/4 C4:1/4 C4:1/4 D4:1/4 D4:1/4 _:1/2 C4:1 E4:1/2 C4:1/2 E4:1/2 C4:1/2 D4:1/4 D4:1/4 _:1/2 C4:1",
+      "left": "_:1/2 G3:1/4 G3:1/4 _:1 _:1/2 B3:1/4 B3:1/4 _:1 _:1/2 G3:1/2 _:1 _:1/2 B3:1/4 B3:1/4 _:1 _:1/2 G3:1/4 G3:1/4 _:1 _:1/2 B3:1/4 B3:1/4 _:1 _:1 _:1 _:1/2 B3:1/4 B3:1/4 _:1"
     },
     {
       "id": "s06_hot_cross_buns",
