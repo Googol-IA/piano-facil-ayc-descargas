@@ -65,6 +65,17 @@
   .privacy li{background:#fff;border:2px solid var(--purple-soft);border-radius:16px;padding:14px 16px}
   footer{padding:32px 0 48px;color:var(--muted);font-size:.92rem;text-align:center}
   @media (max-width:760px){.hero .grid{grid-template-columns:1fr}.kb{margin-top:34px}nav{display:none}.btn.ghost{margin:12px 0 0}}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;list-style:none;padding:0;margin:0}
+  .shots button{display:block;width:100%;padding:0;border:2px solid var(--purple-soft);border-radius:16px;overflow:hidden;background:#fff;cursor:zoom-in;font:inherit;color:inherit}
+  .shots button:hover,.shots button:focus-visible{border-color:var(--purple)}
+  .shots img{display:block;width:100%;height:auto}
+  .shots span{display:block;padding:8px 10px;font-size:.9rem;font-weight:700;color:var(--muted)}
+  dialog.zoom{border:0;padding:0;border-radius:18px;width:min(96vw,1440px,calc(86vh * 1.6));max-width:96vw;background:#fff}
+  dialog.zoom::backdrop{background:#1d1530d9}
+  dialog.zoom img{display:block;width:100%;height:auto;cursor:zoom-out}
+  dialog.zoom .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;font-weight:700}
+  dialog.zoom button{border:0;background:var(--purple-soft);color:var(--purple-dark);border-radius:999px;font:inherit;font-weight:900;padding:8px 16px;cursor:pointer}
+  @media (max-width:760px){.shots{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -73,7 +84,7 @@
   <div class="wrap">
     <header class="top">
       <a class="logo" href="#"><img src="favicon.png" alt="" width="44" height="44">Piano fácil <span>AyC</span></a>
-      <nav><a href="#que-hace">La app</a><a href="#instalar">Instalar</a><a href="#privacidad">Privacidad</a></nav>
+      <nav><a href="#que-hace">La app</a><a href="#capturas">Capturas</a><a href="#instalar">Instalar</a><a href="#privacidad">Privacidad</a></nav>
     </header>
     <div class="grid">
       <div>
@@ -103,28 +114,35 @@
     <h2>Qué puedes hacer</h2>
     <p class="lead">Empieza desde cero: la app te guía nota a nota y se adapta a tu ritmo.</p>
     <div class="cards">
-      <div class="card"><div class="ic">🎹</div><h3>Teclado en pantalla</h3><p>Toca con varios dedos a la vez. Cada tecla suena y se ilumina.</p></div>
-      <div class="card"><div class="ic">🎼</div><h3>Pentagrama y dedos</h3><p>Las notas se desplazan sobre el pentagrama con el número del dedo que toca usar.</p></div>
-      <div class="card"><div class="ic">🐢</div><h3>Espera, ritmo o tortuga</h3><p>Primero a tu paso; después con metrónomo y cuenta atrás, incluso en modo lento.</p></div>
-      <div class="card"><div class="ic">⭐</div><h3>Estrellas y lecciones</h3><p>Cada lección se desbloquea al conseguir estrellas. Sin “game over”, solo ganas.</p></div>
-      <div class="card"><div class="ic">🎤</div><h3>Con tu piano de verdad</h3><p>La app te escucha por el micrófono y reconoce la nota que tocas. El audio no se guarda.</p></div>
-      <div class="card"><div class="ic">🔌</div><h3>Teclado MIDI USB</h3><p>Conecta un teclado a la tablet y toca con él, sin configurar nada.</p></div>
-      <div class="card"><div class="ic">👧</div><h3>Un perfil por persona</h3><p>Cada una con su apodo y su dibujo, y su propio progreso.</p></div>
-      <div class="card"><div class="ic">🌍</div><h3>Canciones del mundo</h3><p>Más de 100 piezas: melodías tradicionales y de dominio público en español, inglés, francés, alemán y más, y ejercicios y sonatinas propios.</p></div>
-      <div class="card"><div class="ic">✋</div><h3>Dónde va la mano</h3><p>Antes de tocar te enseña dónde poner cada dedo, y te avisa cuando la mano tiene que moverse.</p></div>
-      <div class="card"><div class="ic">📖</div><h3>Teoría con dibujos y vídeos</h3><p>Explicaciones cortas y vídeos con voz antes de cada cosa nueva: el teclado, el ritmo, los acordes…</p></div>
-      <div class="card"><div class="ic">🎮</div><h3>Juegos de un minuto</h3><p>«Leer notas», «Escucha y repite» y «Encuentra la tecla», con cuatro niveles, para entrenar la vista, el oído y el teclado.</p></div>
-      <div class="card"><div class="ic">🔁</div><h3>Repaso del día</h3><p>Cada día, tres piezas para practicar un rato: una para mejorar, una para recordar y una nueva.</p></div>
-      <div class="card"><div class="ic">🧭</div><h3>Modo guiado</h3><p>La app propone los pasos: cada frase, cada mano, la pieza entera y por último al ritmo. Se puede saltar o pasar al modo libre.</p></div>
-      <div class="card"><div class="ic">🎹</div><h3>Tocar libre</h3><p>Un teclado para inventar: con acompañamiento de bajo, batería y acordes, teclas que siempre suenan bien y una grabadora para escuchar lo que has tocado.</p></div>
-      <div class="card"><div class="ic">🎼</div><h3>Piezas largas</h3><p>Rondós, una gran sonatina y danzas más largas, hechas con piezas que ya conoces.</p></div>
-      <div class="card"><div class="ic">⏱</div><h3>Notas largas</h3><p>La app mide cuánto mantienes la tecla en las blancas y redondas (en «Esperar» y en «Al ritmo»), y te avisa si sueltas pronto.</p></div>
-      <div class="card"><div class="ic">🥁</div><h3>Banda de fondo</h3><p>Un bajo y una batería suave acompañan las piezas al ritmo, para sentir que tocas en grupo. Se apaga en Ajustes.</p></div>
-      <div class="card"><div class="ic">🏆</div><h3>Canciones de examen</h3><p>Canciones que solo usan lo ya estudiado, para comprobar lo aprendido.</p></div>
-      <div class="card"><div class="ic">🎼</div><h3>Cientos de partituras</h3><p>Más de 600 melodías tradicionales (jigs, reels, valses, villancicos) y piezas clásicas de dominio público, de fáciles a difíciles.</p></div>
-      <div class="card"><div class="ic">📊</div><h3>Mis datos</h3><p>Minutos tocados, días seguidos, aciertos y las notas que más cuestan.</p></div>
+      <div class="card"><div class="ic">🎹</div><h3>Toca como quieras</h3><p>En el teclado de la pantalla, con un teclado MIDI por USB o con tu piano de verdad: la app lo escucha por el micrófono y no guarda el audio.</p></div>
+      <div class="card"><div class="ic">🎼</div><h3>Pentagrama, dedos y mano</h3><p>Cada nota lleva el número del dedo, y la app te avisa cuando la mano tiene que moverse.</p></div>
+      <div class="card"><div class="ic">🐢</div><h3>Esperar o Al ritmo</h3><p>Primero a tu paso, sin prisa; después al ritmo, con metrónomo y banda de fondo. Tú eliges la velocidad.</p></div>
+      <div class="card"><div class="ic">⭐</div><h3>Lecciones paso a paso</h3><p>Desde la primera nota. Con 2 estrellas se supera la lección y se gana una pegatina.</p></div>
+      <div class="card"><div class="ic">🌍</div><h3>Cientos de canciones</h3><p>Infantiles, del cole, melodías tradicionales y piezas clásicas, de fáciles a difíciles.</p></div>
+      <div class="card"><div class="ic">📖</div><h3>Teoría con dibujos y vídeos</h3><p>Explicaciones cortas, algunas con vídeo y voz, antes de cada cosa nueva.</p></div>
+      <div class="card"><div class="ic">🎮</div><h3>Juegos y repaso</h3><p>Juegos de un minuto, tres piezas de repaso al día y un resumen de lo que se ha practicado.</p></div>
+      <div class="card"><div class="ic">✏️</div><h3>Componer</h3><p>Para inventar canciones, escucharlas, acompañarlas y guardarlas en carpetas.</p></div>
     </div>
     <p style="margin-top:18px"><a href="partituras/">🖨 Partituras para imprimir</a> · todas las canciones y lecciones en PDF, con los dedos y el nombre de cada nota. Melodías tradicionales: Nottingham Music Database; piezas clásicas: Mutopia Project (dominio público).</p>
+  </section>
+
+  <section id="capturas">
+    <h2>Así se ve</h2>
+    <p class="lead">Pulsa una imagen para verla en grande. Son pantallas de la app con un perfil de ejemplo.</p>
+    <ul class="shots">
+      <li><button type="button" data-shot="capturas/tocando.webp"><img src="capturas/tocando-p.webp" width="480" height="300" loading="lazy" alt="Captura de la app: Tocando: notas, dedos y teclado"><span>Tocando: notas, dedos y teclado</span></button></li>
+      <li><button type="button" data-shot="capturas/mano.webp"><img src="capturas/mano-p.webp" width="480" height="300" loading="lazy" alt="Captura de la app: Antes de tocar, dónde va la mano"><span>Antes de tocar, dónde va la mano</span></button></li>
+      <li><button type="button" data-shot="capturas/mapa.webp"><img src="capturas/mapa-p.webp" width="480" height="300" loading="lazy" alt="Captura de la app: El mapa de lecciones"><span>El mapa de lecciones</span></button></li>
+      <li><button type="button" data-shot="capturas/canciones.webp"><img src="capturas/canciones-p.webp" width="480" height="300" loading="lazy" alt="Captura de la app: Las canciones"><span>Las canciones</span></button></li>
+      <li><button type="button" data-shot="capturas/juegos.webp"><img src="capturas/juegos-p.webp" width="480" height="300" loading="lazy" alt="Captura de la app: Juegos de un minuto"><span>Juegos de un minuto</span></button></li>
+      <li><button type="button" data-shot="capturas/componer.webp"><img src="capturas/componer-p.webp" width="480" height="300" loading="lazy" alt="Captura de la app: Componer canciones propias"><span>Componer canciones propias</span></button></li>
+      <li><button type="button" data-shot="capturas/pegatinas.webp"><img src="capturas/pegatinas-p.webp" width="480" height="300" loading="lazy" alt="Captura de la app: El álbum de pegatinas"><span>El álbum de pegatinas</span></button></li>
+      <li><button type="button" data-shot="capturas/datos.webp"><img src="capturas/datos-p.webp" width="480" height="300" loading="lazy" alt="Captura de la app: Lo practicado"><span>Lo practicado</span></button></li>
+    </ul>
+    <dialog class="zoom" id="zoom" aria-label="Captura ampliada">
+      <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+      <div class="bar"><button type="button" data-step="-1" aria-label="Anterior">◀</button><span></span><button type="button" data-step="1" aria-label="Siguiente">▶</button><button type="button" data-close>Cerrar ✕</button></div>
+    </dialog>
   </section>
 
   <section id="descargar">
@@ -180,6 +198,30 @@
         if (android) { location.href = url; return; }
         document.querySelectorAll("[data-play-note]").forEach(function (n) { n.style.display = "block"; });
       });
+    });
+  })();
+</script>
+
+<script>
+  // Capturas: al pulsar una se ve en grande; flechas para pasar, Esc, «Cerrar» o pulsar fuera para salir.
+  (function () {
+    var d = document.getElementById("zoom"), list = [].slice.call(document.querySelectorAll("[data-shot]")), i = 0;
+    if (!d || !d.showModal) return;
+    var img = d.querySelector("img"), cap = d.querySelector(".bar span");
+    function show(n) {
+      i = (n + list.length) % list.length;
+      img.src = list[i].getAttribute("data-shot");
+      img.alt = list[i].querySelector("img").alt;
+      cap.textContent = list[i].querySelector("span").textContent;
+    }
+    list.forEach(function (b, n) { b.addEventListener("click", function () { show(n); d.showModal(); }); });
+    d.querySelectorAll("[data-step]").forEach(function (b) { b.addEventListener("click", function () { show(i + Number(b.getAttribute("data-step"))); }); });
+    d.querySelector("[data-close]").addEventListener("click", function () { d.close(); });
+    img.addEventListener("click", function () { d.close(); });
+    d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+    d.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") show(i - 1);
+      if (e.key === "ArrowRight") show(i + 1);
     });
   })();
 </script>
