@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "minApp": 18,
   "lessons": [
     {
@@ -2722,7 +2722,7 @@
     },
     {
       "id": "fa_jingle_bells",
-      "title": "Jingle Bells",
+      "title": "Jingle Bells (Dulce Navidad)",
       "subtitle": "Solo mano derecha · 5 notas, de Do a Sol",
       "language": "en",
       "section": "canciones",
@@ -2784,6 +2784,39 @@
         "sleigh"
       ],
       "chords": "C C C C F C G G C C C C F C G C"
+    },
+    {
+      "id": "xm_peces_rio",
+      "title": "Los peces en el río",
+      "subtitle": "Villancico tradicional · la melodía con la mano derecha, en La menor",
+      "language": "es",
+      "section": "canciones",
+      "group": "Villancicos",
+      "requires": "b14_fa_sostenido",
+      "right": "{bpm=96} C5:1/4 C5:1/8 C5:1/8 C5:1/4 B4:1/8 A4:1/8 B4:1/4 G#4:1/4 E4:1/2 D5:1/4 D5:1/8 D5:1/8 D5:1/4 C5:1/8 B4:1/8 C5:1/4 B4:1/4 A4:1/2 C5:1/4 C5:1/8 C5:1/8 C5:1/4 B4:1/8 A4:1/8 B4:1/4 G#4:1/4 E4:1/2 D5:1/4 D5:1/8 D5:1/8 D5:1/4 C5:1/8 B4:1/8 C5:1/4 B4:1/4 A4:1/4 A4:1/8 B4:1/8 C5:1/8 C5:1/8 C5:1/8 C5:1/8 C5:1/4 C5:1/8 C5:1/8 D5:1/8 C5:1/8 D5:1/8 C5:1/8 B4:1/4 B4:1/8 C5:1/8 D5:1/8 C5:1/8 D5:1/8 C5:1/8 B4:1/4 B4:1/8 A4:1/8 G#4:1/8 A4:1/8 B4:1/8 C5:1/8 A4:1/2 C5:1/4 C5:1/8 C5:1/8 C5:1/4 C5:1/8 C5:1/8 D5:1/8 C5:1/8 D5:1/8 C5:1/8 B4:1/4 B4:1/8 C5:1/8 D5:1/8 C5:1/8 D5:1/8 C5:1/8 B4:1/4 B4:1/8 A4:1/8 G#4:1/8 A4:1/8 B4:1/8 C5:1/8 A4:1/2",
+      "left": null
+    },
+    {
+      "id": "xm_campana",
+      "title": "Campana sobre campana",
+      "subtitle": "Villancico andaluz · la melodía con la mano derecha, con sus repeticiones",
+      "language": "es",
+      "section": "canciones",
+      "group": "Villancicos",
+      "requires": "b14_fa_sostenido",
+      "right": "{bpm=92} {ts=2/4} C4:1/4 C4:1/8 C4:1/8 C4:1/4 B3:1/8 C4:1/8 D4:3/8 B3:1/8 G3:1/2 D4:1/4 D4:1/8 E4:1/8 F4:1/4 E4:1/8 D4:1/8 E4:3/8 D4:1/8 C4:1/2 C4:1/4 C4:1/8 C4:1/8 C4:1/4 B3:1/8 C4:1/8 D4:3/8 B3:1/8 G3:1/2 D4:1/4 D4:1/8 E4:1/8 F4:1/4 E4:1/8 D4:1/8 E4:3/8 D4:1/8 C4:1/4 _:1/8 E4:1/8 G4:1/4 _:1/8 G4:1/8 A4:1/8 G4:1/8 F4:1/8 A4:1/8 G4:1/4 _:1/8 G4:1/8 A4:1/8 G4:1/8 A4:1/8 B4:1/8 C5:1/8 G4:1/8 E4:1/8 A4:1/8 G4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/2 E4:3/8 F4:1/8 E4:1/8 D4:1/8 C4:1/4 G4:3/8 A4:1/8 G4:1/8 F4:1/8 E4:1/4 G4:3/8 G4:1/8 F#4:3/8 D4:1/8 G4:3/8 F4:1/8 E4:1/8 D4:1/8 C4:1/4 E4:3/8 F4:1/8 E4:1/8 D4:1/8 C4:1/4 G4:3/8 A4:1/8 G4:1/8 F4:1/8 E4:1/4 G4:3/8 G4:1/8 F#4:3/8 D4:1/8 G4:3/8 F4:1/8 E4:1/8 D4:1/8 C4:1/8 E4:1/8 G4:1/4 _:1/8 G4:1/8 A4:1/8 G4:1/8 F4:1/8 A4:1/8 G4:1/4 _:1/8 G4:1/8 A4:1/8 G4:1/8 A4:1/8 B4:1/8 C5:1/8 G4:1/8 E4:1/8 A4:1/8 G4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/2",
+      "left": null
+    },
+    {
+      "id": "xm_feliz_navidad",
+      "title": "Feliz Navidad",
+      "subtitle": "José Feliciano · la melodía con la mano derecha, estribillo y estrofa",
+      "language": "es",
+      "section": "canciones",
+      "group": "Villancicos",
+      "requires": "b14_fa_sostenido",
+      "right": "{bpm=100} _:1/4 _:1/8 G4:1/8 C5:1/4 B4:1/8 C5:1/8 A4:1 A4:1/4 _:1/8 A4:1/8 D5:1/4 C5:1/8 A4:1/8 G4:1 G4:1/4 _:1/8 G4:1/8 C5:1/4 B4:1/8 C5:1/8 A4:3/8 F4:1/8 A4:1/4 A4:1/4 G4:1/8 G4:1/8 A4:1/8 G4:1/8 F4:1/4 F4:1/8 E4:1/8 E4:1 _:1/8 E5:1/8 E5:1/8 E5:1/8 E5:1/8 D5:1/4 C5:1/8 C5:1/4 A4:1/4 A4:1/8 C5:3/8 _:1/8 D5:1/8 D5:1/8 D5:1/8 D5:1/4 C5:1/8 A4:1/8 A4:1/4 G4:1/4 F#4:1/8 G4:3/8 _:1/8 E5:1/8 E5:1/8 E5:1/8 E5:1/8 D5:1/4 C5:1/8 C5:1/4 A4:1/4 A4:1/8 A4:1/8 D5:1/8 C5:1/8 B4:1/8 B4:3/8 C5:1/4 D5:1/4 D5:1/4 C5:3/4 _:1/4 _:1/8 G4:1/8 C5:1/4 B4:1/8 C5:1/8 E4:1 E4:1/4 E5:1/8 E5:1/8 E5:1/4 _:1/4",
+      "left": null
     },
     {
       "id": "fa_ho_ho_ho",
