@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "minApp": 18,
   "lessons": [
     {
@@ -61,14 +61,26 @@
       "left": null
     },
     {
+      "id": "l03_mano_izquierda",
+      "title": "Mano izquierda",
+      "subtitle": "El meñique izquierdo en el Do grave",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Básicos",
+      "requires": "l05_cinco_notas",
+      "right": null,
+      "left": "{bpm=72} C3:1/4@5 D3:1/4@4 E3:1/4@3 E3:1/4 D3:1/4 C3:1/4 C3:1/2 C3:1/4 D3:1/4 E3:1/4 C3:1/4 E3:1/4 D3:1/4 C3:1/2 E3:1/4 D3:1/4 C3:1/4 D3:1/4 E3:1/2 E3:1/2 D3:1/4 D3:1/4 E3:1/4 D3:1/4 C3:1 C3:1/4 C3:1/4 D3:1/4 D3:1/4 E3:1/4 E3:1/4 D3:1/2 E3:1/4 E3:1/4 D3:1/4 D3:1/4 C3:1/2 C3:1/2 C3:1/4 E3:1/4 D3:1/4 E3:1/4 C3:1",
+      "theory": "t05_izquierda"
+    },
+    {
       "id": "b01_saltitos",
       "title": "Saltitos",
       "subtitle": "Saltar una tecla: Do-Mi, Re-Fa, Mi-Sol",
       "language": "inst",
       "section": "lecciones",
       "group": "Básicos",
-      "requires": "l05_cinco_notas",
-      "right": "{bpm=72} C4:1/4 E4:1/4 C4:1/4 E4:1/4 D4:1/4 F4:1/4 D4:1/2 E4:1/4 G4:1/4 E4:1/4 G4:1/4 F4:1/4 D4:1/4 C4:1/2 C4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/2 C4:1/2 D4:1/4 F4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/4 D4:1/2 G4:1/4 E4:1/4 F4:1/4 D4:1/4 E4:1/4 C4:1/4 D4:1/2 C4:1/4 E4:1/4 D4:1/4 F4:1/4 E4:1/4 G4:1/4 C4:1/4 _:1/4",
+      "requires": "l03_mano_izquierda",
+      "right": "{bpm=62} C4:1/4 E4:1/4 C4:1/4 E4:1/4 D4:1/4 F4:1/4 D4:1/2 E4:1/4 G4:1/4 E4:1/4 G4:1/4 F4:1/4 D4:1/4 C4:1/2 C4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/2 C4:1/2 D4:1/4 F4:1/4 E4:1/4 G4:1/4 E4:1/4 C4:1/4 D4:1/2 G4:1/4 E4:1/4 F4:1/4 D4:1/4 E4:1/4 C4:1/4 D4:1/2 C4:1/4 E4:1/4 D4:1/4 F4:1/4 E4:1/4 G4:1/4 C4:1/4 _:1/4",
       "left": null
     },
     {
@@ -79,8 +91,19 @@
       "section": "lecciones",
       "group": "Básicos",
       "requires": "b01_saltitos",
-      "right": "{bpm=62} C4:1/4 C4:1/4 C4:1/4 C4:1/4 D4:1/4 D4:1/4 D4:1/2 E4:1/4 E4:1/4 E4:1/4 E4:1/4 F4:1/4 F4:1/4 F4:1/2 G4:1/4 G4:1/4 G4:1/4 G4:1/4 F4:1/4 F4:1/4 E4:1/2 D4:1/4 D4:1/4 D4:1/4 D4:1/4 C4:1/4 C4:1/4 C4:1/2 E4:1/4 E4:1/4 D4:1/4 D4:1/4 C4:1/4 C4:1/4 D4:1/2 G4:1/4 G4:1/4 E4:1/4 E4:1/4 C4:1/2 _:1/2",
+      "right": "{bpm=66} C4:1/4 C4:1/4 C4:1/4 C4:1/4 D4:1/4 D4:1/4 D4:1/2 E4:1/4 E4:1/4 E4:1/4 E4:1/4 F4:1/4 F4:1/4 F4:1/2 G4:1/4 G4:1/4 G4:1/4 G4:1/4 F4:1/4 F4:1/4 E4:1/2 D4:1/4 D4:1/4 D4:1/4 D4:1/4 C4:1/4 C4:1/4 C4:1/2 E4:1/4 E4:1/4 D4:1/4 D4:1/4 C4:1/4 C4:1/4 D4:1/2 G4:1/4 G4:1/4 E4:1/4 E4:1/4 C4:1/2 _:1/2",
       "left": null
+    },
+    {
+      "id": "b09_izq_saltos",
+      "title": "Saltitos con la izquierda",
+      "subtitle": "Saltar teclas con la mano izquierda",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Básicos",
+      "requires": "b02_notas_repetidas",
+      "right": null,
+      "left": "{bpm=61} C3:1/4@5 E3:1/4@3 C3:1/4 E3:1/4 D3:1/4 F3:1/4 D3:1/2 E3:1/4 G3:1/4 E3:1/4 G3:1/4 F3:1/4 D3:1/4 C3:1/2 C3:1/4 E3:1/4 G3:1/4 E3:1/4 C3:1/2 C3:1/2 G3:1/4 E3:1/4 F3:1/4 D3:1/4 E3:1/4 C3:1/4 D3:1/2 C3:1/4 E3:1/4 D3:1/4 F3:1/4 E3:1/4 G3:1/4 F3:1/2 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3:1"
     },
     {
       "id": "b03_silencios",
@@ -89,8 +112,8 @@
       "language": "inst",
       "section": "lecciones",
       "group": "Básicos",
-      "requires": "b02_notas_repetidas",
-      "right": "{bpm=66} C4:1/4 D4:1/4 E4:1/4 _:1/4 E4:1/4 F4:1/4 G4:1/4 _:1/4 G4:1/4 F4:1/4 E4:1/4 _:1/4 D4:1/4 C4:1/2 _:1/4 E4:1/4 _:1/4 E4:1/4 _:1/4 D4:1/4 D4:1/4 C4:1/2 C4:1/4 E4:1/4 G4:1/4 _:1/4 G4:1/4 E4:1/4 C4:1/2 D4:1/4 _:1/4 F4:1/4 _:1/4 E4:1/4 _:1/4 C4:1/4 _:1/4 C4:1/4 D4:1/4 E4:1/4 F4:1/4 G4:1/2 _:1/2",
+      "requires": "b09_izq_saltos",
+      "right": "{bpm=71} C4:1/4 D4:1/4 E4:1/4 _:1/4 E4:1/4 F4:1/4 G4:1/4 _:1/4 G4:1/4 F4:1/4 E4:1/4 _:1/4 D4:1/4 C4:1/2 _:1/4 E4:1/4 _:1/4 E4:1/4 _:1/4 D4:1/4 D4:1/4 C4:1/2 C4:1/4 E4:1/4 G4:1/4 _:1/4 G4:1/4 E4:1/4 C4:1/2 D4:1/4 _:1/4 F4:1/4 _:1/4 E4:1/4 _:1/4 C4:1/4 _:1/4 C4:1/4 D4:1/4 E4:1/4 F4:1/4 G4:1/2 _:1/2",
       "left": null,
       "theory": "t04_silencios"
     },
@@ -102,7 +125,7 @@
       "section": "lecciones",
       "group": "Básicos",
       "requires": "b03_silencios",
-      "right": "{bpm=61} G4:1/4@1 A4:1/4@2 B4:1/4@3 C5:1/4@4 D5:1/2@5 D5:1/4 C5:1/4 B4:1/4 A4:1/4 G4:1/2 G4:1/4 A4:1/4 B4:1/4 G4:1/4 B4:1/4 A4:1/4 G4:1/2 B4:1/4 C5:1/4 D5:1/4 B4:1/4 C5:1/4 A4:1/4 B4:1/2 G4:1/4 B4:1/4 A4:1/4 C5:1/4 B4:1/4 D5:1/4 C5:1/2 D5:1/4 B4:1/4 C5:1/4 A4:1/4 B4:1/4 A4:1/4 G4:1/4 _:1/4",
+      "right": "{bpm=66} G4:1/4@1 A4:1/4@2 B4:1/4@3 C5:1/4@4 D5:1/2@5 D5:1/4 C5:1/4 B4:1/4 A4:1/4 G4:1/2 G4:1/4 A4:1/4 B4:1/4 G4:1/4 B4:1/4 A4:1/4 G4:1/2 B4:1/4 C5:1/4 D5:1/4 B4:1/4 C5:1/4 A4:1/4 B4:1/2 G4:1/4 B4:1/4 A4:1/4 C5:1/4 B4:1/4 D5:1/4 C5:1/2 D5:1/4 B4:1/4 C5:1/4 A4:1/4 B4:1/4 A4:1/4 G4:1/4 _:1/4",
       "left": null,
       "theory": "t14_posicion_sol"
     },
@@ -118,14 +141,25 @@
       "left": null
     },
     {
+      "id": "l08_izquierda_cinco",
+      "title": "Cinco notas graves",
+      "subtitle": "Los cinco dedos de la mano izquierda",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Básicos",
+      "requires": "b04_posicion_sol",
+      "right": null,
+      "left": "{bpm=74} C3:1/4@5 D3:1/4@4 E3:1/4@3 F3:1/4@2 G3:1/2@1 G3:1/4@1 F3:1/4@2 E3:1/4@3 D3:1/4@4 C3:1/2@5 C3:1/4 E3:1/4 D3:1/4 F3:1/4 E3:1/4 G3:1/4 F3:1/2 G3:1/4 E3:1/4 F3:1/4 D3:1/4 E3:1/4 C3:1/4 D3:1/2 C3:1/4 D3:1/4 E3:1/4 F3:1/4 G3:1/4 G3:1/4 G3:1/2 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3:1/4 C3:1/4 C3:1/2"
+    },
+    {
       "id": "b05_sol_abajo",
       "title": "Bajando desde Re",
       "subtitle": "Posición de Sol, ahora bajando",
       "language": "inst",
       "section": "lecciones",
       "group": "Básicos",
-      "requires": "b04_posicion_sol",
-      "right": "{bpm=71} D5:1/4@5 C5:1/4 B4:1/4 A4:1/4 G4:1/2 A4:1/2 B4:1/4 A4:1/4 G4:1/4 A4:1/4 B4:1/2 B4:1/2 D5:1/4 D5:1/4 C5:1/4 C5:1/4 B4:1/4 B4:1/4 A4:1/2 G4:1/4 B4:1/4 D5:1/4 B4:1/4 G4:1/2 G4:1/2 C5:1/4 B4:1/4 A4:1/4 G4:1/4 A4:1/4 B4:1/4 A4:1/2 D5:1/4 C5:1/4 B4:1/4 A4:1/4 G4:1/2 _:1/2",
+      "requires": "l08_izquierda_cinco",
+      "right": "{bpm=65} D5:1/4@5 C5:1/4 B4:1/4 A4:1/4 G4:1/2 A4:1/2 B4:1/4 A4:1/4 G4:1/4 A4:1/4 B4:1/2 B4:1/2 D5:1/4 D5:1/4 C5:1/4 C5:1/4 B4:1/4 B4:1/4 A4:1/2 G4:1/4 B4:1/4 D5:1/4 B4:1/4 G4:1/2 G4:1/2 C5:1/4 B4:1/4 A4:1/4 G4:1/4 A4:1/4 B4:1/4 A4:1/2 D5:1/4 C5:1/4 B4:1/4 A4:1/4 G4:1/2 _:1/2",
       "left": null,
       "theory": "t45_cambiar_mano"
     },
@@ -141,47 +175,13 @@
       "left": null
     },
     {
-      "id": "l03_mano_izquierda",
-      "title": "Mano izquierda",
-      "subtitle": "El meñique izquierdo en el Do grave",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "b05_sol_abajo",
-      "right": null,
-      "left": "{bpm=66} C3:1/4@5 D3:1/4@4 E3:1/4@3 E3:1/4 D3:1/4 C3:1/4 C3:1/2 C3:1/4 D3:1/4 E3:1/4 C3:1/4 E3:1/4 D3:1/4 C3:1/2 E3:1/4 D3:1/4 C3:1/4 D3:1/4 E3:1/2 E3:1/2 D3:1/4 D3:1/4 E3:1/4 D3:1/4 C3:1 C3:1/4 C3:1/4 D3:1/4 D3:1/4 E3:1/4 E3:1/4 D3:1/2 E3:1/4 E3:1/4 D3:1/4 D3:1/4 C3:1/2 C3:1/2 C3:1/4 E3:1/4 D3:1/4 E3:1/4 C3:1",
-      "theory": "t05_izquierda"
-    },
-    {
-      "id": "b09_izq_saltos",
-      "title": "Saltitos con la izquierda",
-      "subtitle": "Saltar teclas con la mano izquierda",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "l03_mano_izquierda",
-      "right": null,
-      "left": "{bpm=74} C3:1/4@5 E3:1/4@3 C3:1/4 E3:1/4 D3:1/4 F3:1/4 D3:1/2 E3:1/4 G3:1/4 E3:1/4 G3:1/4 F3:1/4 D3:1/4 C3:1/2 C3:1/4 E3:1/4 G3:1/4 E3:1/4 C3:1/2 C3:1/2 G3:1/4 E3:1/4 F3:1/4 D3:1/4 E3:1/4 C3:1/4 D3:1/2 C3:1/4 E3:1/4 D3:1/4 F3:1/4 E3:1/4 G3:1/4 F3:1/2 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3:1"
-    },
-    {
-      "id": "l08_izquierda_cinco",
-      "title": "Cinco notas graves",
-      "subtitle": "Los cinco dedos de la mano izquierda",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "b09_izq_saltos",
-      "right": null,
-      "left": "{bpm=65} C3:1/4@5 D3:1/4@4 E3:1/4@3 F3:1/4@2 G3:1/2@1 G3:1/4@1 F3:1/4@2 E3:1/4@3 D3:1/4@4 C3:1/2@5 C3:1/4 E3:1/4 D3:1/4 F3:1/4 E3:1/4 G3:1/4 F3:1/2 G3:1/4 E3:1/4 F3:1/4 D3:1/4 E3:1/4 C3:1/4 D3:1/2 C3:1/4 D3:1/4 E3:1/4 F3:1/4 G3:1/4 G3:1/4 G3:1/2 G3:1/4 F3:1/4 E3:1/4 D3:1/4 C3:1/4 C3:1/4 C3:1/2"
-    },
-    {
       "id": "l07_escala_de_do",
       "title": "La escala de Do",
       "subtitle": "El pulgar pasa por debajo para llegar al Do agudo",
       "language": "inst",
       "section": "lecciones",
       "group": "Básicos",
-      "requires": "l08_izquierda_cinco",
+      "requires": "b05_sol_abajo",
       "right": "{bpm=69} C4:1/4@1 D4:1/4@2 E4:1/4@3 F4:1/4@1 G4:1/4@2 A4:1/4@3 B4:1/4@4 C5:1/4@5 C5:1/4@5 B4:1/4@4 A4:1/4@3 G4:1/4@2 F4:1/4@1 E4:1/4@3 D4:1/4@2 C4:1/4@1 C4:1/8@1 D4:1/8@2 E4:1/8@3 F4:1/8@4 G4:1/8@5 F4:1/8@4 E4:1/8@3 D4:1/8@2 C4:1/2@1 _:1/2 B4:1/4@4 A4:1/4@3 G4:1/4@2 F4:1/4@1 E4:1/4@3 D4:1/4@2 C4:1/2@1 C4:1/4@1 E4:1/4@3 D4:1/4@2 F4:1/4@1 E4:1/4@3 G4:1/4@2 F4:1/4@1 A4:1/4@3 G4:1/4@2 B4:1/4@4 A4:1/4@3 C5:1/4@5 C5:1/2@5 B4:1/4@4 A4:1/4@3 G4:1/4@2 F4:1/4@1 E4:1/4@3 D4:1/4@2 C4:1@1",
       "left": null,
       "theory": "t06_pulgar"
@@ -494,6 +494,17 @@
       "left": "{bpm=84} C3:1/4 C3:1/4 D3:1/2 E3:1/4 E3:1/4 F3:1/2 G3:1/4 G3:1/4 E3:1/4 C3:1/4 D3:1/2 C3:1/2 G3:1/2 E3:1/4 E3:1/4 F3:1/2 D3:1/4 D3:1/4 C3:1/4 D3:1/4 E3:1/4 F3:1/4 G3:1/2 G3:1/2 E3:1 D3:1/2 D3:1/2 C3:1/4 D3:1/4 E3:1/4 C3:1/4 D3:3/4 E3:1/4 C3:1 E3:1/4 F3:1/4 G3:1/4 E3:1/4 C3:1"
     },
     {
+      "id": "l03_mano_izquierda_pun",
+      "title": "Mano izquierda · ritmo punteado",
+      "subtitle": "Lo mismo con ritmo saltarín: larga y corta",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Básicos",
+      "requires": "l03_mano_izquierda",
+      "right": null,
+      "left": "{bpm=75} C3:3/8@5 D3:1/8@4 E3:3/8@3 E3:1/8 D3:3/8 C3:1/8 C3:1/2 C3:3/8 D3:1/8 E3:3/8 C3:1/8 E3:3/8 D3:1/8 C3:1/2 E3:3/8 D3:1/8 C3:3/8 D3:1/8 E3:1/2 E3:1/2 D3:3/8 D3:1/8 E3:3/8 D3:1/8 C3:1 C3:3/8 C3:1/8 D3:3/8 D3:1/8 E3:3/8 E3:1/8 D3:1/2 E3:3/8 E3:1/8 D3:3/8 D3:1/8 C3:1/2 C3:1/2 C3:3/8 E3:1/8 D3:3/8 E3:1/8 C3:1"
+    },
+    {
       "id": "b01_saltitos_izq",
       "title": "Saltitos · mano izquierda",
       "subtitle": "El mismo patrón, ahora con la mano izquierda",
@@ -502,7 +513,7 @@
       "group": "Básicos",
       "requires": "b01_saltitos",
       "right": null,
-      "left": "{bpm=75} C3:1/4 E3:1/4 C3:1/4 E3:1/4 D3:1/4 F3:1/4 D3:1/2 E3:1/4 G3:1/4 E3:1/4 G3:1/4 F3:1/4 D3:1/4 C3:1/2 C3:1/4 E3:1/4 G3:1/4 E3:1/4 C3:1/2 C3:1/2 D3:1/4 F3:1/4 E3:1/4 G3:1/4 E3:1/4 C3:1/4 D3:1/2 G3:1/4 E3:1/4 F3:1/4 D3:1/4 E3:1/4 C3:1/4 D3:1/2 C3:1/4 E3:1/4 D3:1/4 F3:1/4 E3:1/4 G3:1/4 C3:1/4 _:1/4"
+      "left": "{bpm=79} C3:1/4 E3:1/4 C3:1/4 E3:1/4 D3:1/4 F3:1/4 D3:1/2 E3:1/4 G3:1/4 E3:1/4 G3:1/4 F3:1/4 D3:1/4 C3:1/2 C3:1/4 E3:1/4 G3:1/4 E3:1/4 C3:1/2 C3:1/2 D3:1/4 F3:1/4 E3:1/4 G3:1/4 E3:1/4 C3:1/4 D3:1/2 G3:1/4 E3:1/4 F3:1/4 D3:1/4 E3:1/4 C3:1/4 D3:1/2 C3:1/4 E3:1/4 D3:1/4 F3:1/4 E3:1/4 G3:1/4 C3:1/4 _:1/4"
     },
     {
       "id": "b02_notas_repetidas_izq",
@@ -513,29 +524,7 @@
       "group": "Básicos",
       "requires": "b02_notas_repetidas",
       "right": null,
-      "left": "{bpm=79} C3:1/4 C3:1/4 C3:1/4 C3:1/4 D3:1/4 D3:1/4 D3:1/2 E3:1/4 E3:1/4 E3:1/4 E3:1/4 F3:1/4 F3:1/4 F3:1/2 G3:1/4 G3:1/4 G3:1/4 G3:1/4 F3:1/4 F3:1/4 E3:1/2 D3:1/4 D3:1/4 D3:1/4 D3:1/4 C3:1/4 C3:1/4 C3:1/2 E3:1/4 E3:1/4 D3:1/4 D3:1/4 C3:1/4 C3:1/4 D3:1/2 G3:1/4 G3:1/4 E3:1/4 E3:1/4 C3:1/2 _:1/2"
-    },
-    {
-      "id": "b03_silencios_izq",
-      "title": "Los silencios · mano izquierda",
-      "subtitle": "El mismo patrón, ahora con la mano izquierda",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "b03_silencios",
-      "right": null,
-      "left": "{bpm=73} C3:1/4 D3:1/4 E3:1/4 _:1/4 E3:1/4 F3:1/4 G3:1/4 _:1/4 G3:1/4 F3:1/4 E3:1/4 _:1/4 D3:1/4 C3:1/2 _:1/4 E3:1/4 _:1/4 E3:1/4 _:1/4 D3:1/4 D3:1/4 C3:1/2 C3:1/4 E3:1/4 G3:1/4 _:1/4 G3:1/4 E3:1/4 C3:1/2 D3:1/4 _:1/4 F3:1/4 _:1/4 E3:1/4 _:1/4 C3:1/4 _:1/4 C3:1/4 D3:1/4 E3:1/4 F3:1/4 G3:1/2 _:1/2"
-    },
-    {
-      "id": "l03_mano_izquierda_pun",
-      "title": "Mano izquierda · ritmo punteado",
-      "subtitle": "Lo mismo con ritmo saltarín: larga y corta",
-      "language": "inst",
-      "section": "lecciones",
-      "group": "Básicos",
-      "requires": "l03_mano_izquierda",
-      "right": null,
-      "left": "{bpm=84} C3:3/8@5 D3:1/8@4 E3:3/8@3 E3:1/8 D3:3/8 C3:1/8 C3:1/2 C3:3/8 D3:1/8 E3:3/8 C3:1/8 E3:3/8 D3:1/8 C3:1/2 E3:3/8 D3:1/8 C3:3/8 D3:1/8 E3:1/2 E3:1/2 D3:3/8 D3:1/8 E3:3/8 D3:1/8 C3:1 C3:3/8 C3:1/8 D3:3/8 D3:1/8 E3:3/8 E3:1/8 D3:1/2 E3:3/8 E3:1/8 D3:3/8 D3:1/8 C3:1/2 C3:1/2 C3:3/8 E3:1/8 D3:3/8 E3:1/8 C3:1"
+      "left": "{bpm=73} C3:1/4 C3:1/4 C3:1/4 C3:1/4 D3:1/4 D3:1/4 D3:1/2 E3:1/4 E3:1/4 E3:1/4 E3:1/4 F3:1/4 F3:1/4 F3:1/2 G3:1/4 G3:1/4 G3:1/4 G3:1/4 F3:1/4 F3:1/4 E3:1/2 D3:1/4 D3:1/4 D3:1/4 D3:1/4 C3:1/4 C3:1/4 C3:1/2 E3:1/4 E3:1/4 D3:1/4 D3:1/4 C3:1/4 C3:1/4 D3:1/2 G3:1/4 G3:1/4 E3:1/4 E3:1/4 C3:1/2 _:1/2"
     },
     {
       "id": "b09_izq_saltos_pun",
@@ -546,7 +535,18 @@
       "group": "Básicos",
       "requires": "b09_izq_saltos",
       "right": null,
-      "left": "{bpm=78} C3:3/8@5 E3:1/8@3 C3:3/8 E3:1/8 D3:3/8 F3:1/8 D3:1/2 E3:3/8 G3:1/8 E3:3/8 G3:1/8 F3:3/8 D3:1/8 C3:1/2 C3:3/8 E3:1/8 G3:3/8 E3:1/8 C3:1/2 C3:1/2 G3:3/8 E3:1/8 F3:3/8 D3:1/8 E3:3/8 C3:1/8 D3:1/2 C3:3/8 E3:1/8 D3:3/8 F3:1/8 E3:3/8 G3:1/8 F3:1/2 G3:3/8 F3:1/8 E3:3/8 D3:1/8 C3:1"
+      "left": "{bpm=84} C3:3/8@5 E3:1/8@3 C3:3/8 E3:1/8 D3:3/8 F3:1/8 D3:1/2 E3:3/8 G3:1/8 E3:3/8 G3:1/8 F3:3/8 D3:1/8 C3:1/2 C3:3/8 E3:1/8 G3:3/8 E3:1/8 C3:1/2 C3:1/2 G3:3/8 E3:1/8 F3:3/8 D3:1/8 E3:3/8 C3:1/8 D3:1/2 C3:3/8 E3:1/8 D3:3/8 F3:1/8 E3:3/8 G3:1/8 F3:1/2 G3:3/8 F3:1/8 E3:3/8 D3:1/8 C3:1"
+    },
+    {
+      "id": "b03_silencios_izq",
+      "title": "Los silencios · mano izquierda",
+      "subtitle": "El mismo patrón, ahora con la mano izquierda",
+      "language": "inst",
+      "section": "lecciones",
+      "group": "Básicos",
+      "requires": "b03_silencios",
+      "right": null,
+      "left": "{bpm=78} C3:1/4 D3:1/4 E3:1/4 _:1/4 E3:1/4 F3:1/4 G3:1/4 _:1/4 G3:1/4 F3:1/4 E3:1/4 _:1/4 D3:1/4 C3:1/2 _:1/4 E3:1/4 _:1/4 E3:1/4 _:1/4 D3:1/4 D3:1/4 C3:1/2 C3:1/4 E3:1/4 G3:1/4 _:1/4 G3:1/4 E3:1/4 C3:1/2 D3:1/4 _:1/4 F3:1/4 _:1/4 E3:1/4 _:1/4 C3:1/4 _:1/4 C3:1/4 D3:1/4 E3:1/4 F3:1/4 G3:1/2 _:1/2"
     },
     {
       "id": "l08_izquierda_cinco_pun",
@@ -2792,7 +2792,7 @@
       "language": "es",
       "section": "canciones",
       "group": "Villancicos",
-      "requires": "b14_fa_sostenido",
+      "requires": "l05_cinco_notas",
       "right": "{bpm=96} C5:1/4 C5:1/8 C5:1/8 C5:1/4 B4:1/8 A4:1/8 B4:1/4 G#4:1/4 E4:1/2 D5:1/4 D5:1/8 D5:1/8 D5:1/4 C5:1/8 B4:1/8 C5:1/4 B4:1/4 A4:1/2 C5:1/4 C5:1/8 C5:1/8 C5:1/4 B4:1/8 A4:1/8 B4:1/4 G#4:1/4 E4:1/2 D5:1/4 D5:1/8 D5:1/8 D5:1/4 C5:1/8 B4:1/8 C5:1/4 B4:1/4 A4:1/4 A4:1/8 B4:1/8 C5:1/8 C5:1/8 C5:1/8 C5:1/8 C5:1/4 C5:1/8 C5:1/8 D5:1/8 C5:1/8 D5:1/8 C5:1/8 B4:1/4 B4:1/8 C5:1/8 D5:1/8 C5:1/8 D5:1/8 C5:1/8 B4:1/4 B4:1/8 A4:1/8 G#4:1/8 A4:1/8 B4:1/8 C5:1/8 A4:1/2 C5:1/4 C5:1/8 C5:1/8 C5:1/4 C5:1/8 C5:1/8 D5:1/8 C5:1/8 D5:1/8 C5:1/8 B4:1/4 B4:1/8 C5:1/8 D5:1/8 C5:1/8 D5:1/8 C5:1/8 B4:1/4 B4:1/8 A4:1/8 G#4:1/8 A4:1/8 B4:1/8 C5:1/8 A4:1/2",
       "left": null
     },
@@ -2803,7 +2803,7 @@
       "language": "es",
       "section": "canciones",
       "group": "Villancicos",
-      "requires": "b14_fa_sostenido",
+      "requires": "l05_cinco_notas",
       "right": "{bpm=92} {ts=2/4} C4:1/4 C4:1/8 C4:1/8 C4:1/4 B3:1/8 C4:1/8 D4:3/8 B3:1/8 G3:1/2 D4:1/4 D4:1/8 E4:1/8 F4:1/4 E4:1/8 D4:1/8 E4:3/8 D4:1/8 C4:1/2 C4:1/4 C4:1/8 C4:1/8 C4:1/4 B3:1/8 C4:1/8 D4:3/8 B3:1/8 G3:1/2 D4:1/4 D4:1/8 E4:1/8 F4:1/4 E4:1/8 D4:1/8 E4:3/8 D4:1/8 C4:1/4 _:1/8 E4:1/8 G4:1/4 _:1/8 G4:1/8 A4:1/8 G4:1/8 F4:1/8 A4:1/8 G4:1/4 _:1/8 G4:1/8 A4:1/8 G4:1/8 A4:1/8 B4:1/8 C5:1/8 G4:1/8 E4:1/8 A4:1/8 G4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/2 E4:3/8 F4:1/8 E4:1/8 D4:1/8 C4:1/4 G4:3/8 A4:1/8 G4:1/8 F4:1/8 E4:1/4 G4:3/8 G4:1/8 F#4:3/8 D4:1/8 G4:3/8 F4:1/8 E4:1/8 D4:1/8 C4:1/4 E4:3/8 F4:1/8 E4:1/8 D4:1/8 C4:1/4 G4:3/8 A4:1/8 G4:1/8 F4:1/8 E4:1/4 G4:3/8 G4:1/8 F#4:3/8 D4:1/8 G4:3/8 F4:1/8 E4:1/8 D4:1/8 C4:1/8 E4:1/8 G4:1/4 _:1/8 G4:1/8 A4:1/8 G4:1/8 F4:1/8 A4:1/8 G4:1/4 _:1/8 G4:1/8 A4:1/8 G4:1/8 A4:1/8 B4:1/8 C5:1/8 G4:1/8 E4:1/8 A4:1/8 G4:1/8 F4:1/8 E4:1/8 D4:1/8 C4:1/2",
       "left": null
     },
@@ -2814,7 +2814,7 @@
       "language": "es",
       "section": "canciones",
       "group": "Villancicos",
-      "requires": "b14_fa_sostenido",
+      "requires": "l05_cinco_notas",
       "right": "{bpm=100} _:1/4 _:1/8 G4:1/8 C5:1/4 B4:1/8 C5:1/8 A4:1 A4:1/4 _:1/8 A4:1/8 D5:1/4 C5:1/8 A4:1/8 G4:1 G4:1/4 _:1/8 G4:1/8 C5:1/4 B4:1/8 C5:1/8 A4:3/8 F4:1/8 A4:1/4 A4:1/4 G4:1/8 G4:1/8 A4:1/8 G4:1/8 F4:1/4 F4:1/8 E4:1/8 E4:1 _:1/8 E5:1/8 E5:1/8 E5:1/8 E5:1/8 D5:1/4 C5:1/8 C5:1/4 A4:1/4 A4:1/8 C5:3/8 _:1/8 D5:1/8 D5:1/8 D5:1/8 D5:1/4 C5:1/8 A4:1/8 A4:1/4 G4:1/4 F#4:1/8 G4:3/8 _:1/8 E5:1/8 E5:1/8 E5:1/8 E5:1/8 D5:1/4 C5:1/8 C5:1/4 A4:1/4 A4:1/8 A4:1/8 D5:1/8 C5:1/8 B4:1/8 B4:3/8 C5:1/4 D5:1/4 D5:1/4 C5:3/4 _:1/4 _:1/8 G4:1/8 C5:1/4 B4:1/8 C5:1/8 E4:1 E4:1/4 E5:1/8 E5:1/8 E5:1/4 _:1/4",
       "left": null
     },
